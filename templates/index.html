@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trakya İhale Takip</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="ana-baslik">
+        <div class="baslik-icerik">
+            <div>
+                <h1>Trakya İhale Takip</h1>
+                <p>Araç ve gayrimenkul satış ilanlarını tek yerde takip et</p>
+            </div>
+
+            <div class="guncelleme-paneli">
+                <div class="guncelleme-bilgisi">
+                    Son genel güncelleme:
+                    <strong id="son-guncelleme">{{ son_guncelleme }}</strong>
+                </div>
+
+                <form method="POST" action="{{ url_for('sgk_guncelle') }}" id="sgk-guncelleme-formu">
+                    <button
+                        type="submit"
+                        class="sgk-guncelleme-butonu"
+                        id="sgk-guncelleme-butonu"
+                        {% if sgk_guncelleme_devam_ediyor %}disabled{% endif %}
+                    >
+                        {% if sgk_guncelleme_devam_ediyor %}
+                            Güncelleme devam ediyor...
+                        {% else %}
+                            Tüm İlanları Güncelle
+                        {% endif %}
+                    </button>
+                </form>
+
+                <div id="sgk-guncelleme-durumu" class="guncelleme-durumu"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="sayfa">
+        <section class="ozet-alani">
+            <div class="ozet-karti">
+                <span class="ozet-baslik">Gösterilen ilan</span>
+                <strong>{{ ilanlar|length }}</strong>
+            </div>
+            <div class="ozet-karti">
+                <span class="ozet-baslik">Favori ilan</span>
+                <strong id="favori-sayisi">{{ favori_sayisi }}</strong>
+            </div>
+            <div class="ozet-karti">
+                <span class="ozet-baslik">Takip edilen şehir</span>
+                <strong>5</strong>
+            </div>
+        </section>
+
+        <section class="filtre-kutusu">
+            <div class="filtre-baslik-satiri">
+                <h2>İlanları filtrele ve sırala</h2>
+
+                <a
+                    href="{{ url_for('ana_sayfa', favoriler=0 if favoriler else 1, sehir=secili_sehir, kategori=secili_kategori, kaynak=secili_kaynak, arama=secili_arama, siralama=secili_siralama) }}"
+                    class="favoriler-gecisi {% if favoriler %}aktif{% endif %}"
+                >
+                    ★ Favoriler ({{ favori_sayisi }})
+                </a>
+            </div>
+
+            <form method="GET" action="/" class="filtre-formu">
+                {% if favoriler %}
+                    <input type="hidden" name="favoriler" value="1">
+                {% endif %}
+
+                <div class="form-alani">
+                    <label for="arama">İlan ara</label>
+                    <input
+                        type="text"
+                        id="arama"
+                        name="arama"
+                        value="{{ secili_arama }}"
+                        placeholder="Başlık, ilçe veya kurum ara"
+                    >
+                </div>
+
+                <div class="form-alani">
+                    <label for="sehir">Şehir</label>
+                    <select id="sehir" name="sehir">
+                        <option value="">Tüm şehirler</option>
+                        {% for sehir in sehirler %}
+                            <option value="{{ sehir }}" {% if secili_sehir == sehir %}selected{% endif %}>
+                                {{ sehir }}
+                            </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-alani">
+                    <label for="kategori">Kategori</label>
+                    <select id="kategori" name="kategori">
+                        <option value="">Tüm kategoriler</option>
+                        {% for kategori in kategoriler %}
+                            <option value="{{ kategori.kod }}" {% if secili_kategori == kategori.kod %}selected{% endif %}>
+                                {{ kategori.ikon }} {{ kategori.ad }}
+                            </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-alani">
+                    <label for="kaynak">Kaynak</label>
+                    <select id="kaynak" name="kaynak">
+                        <option value="">Tüm kaynaklar</option>
+                        {% for kaynak in kaynaklar %}
+                            <option value="{{ kaynak }}" {% if secili_kaynak == kaynak %}selected{% endif %}>
+                                {{ kaynak }}
+                            </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-alani">
+                    <label for="siralama">Sıralama</label>
+                    <select id="siralama" name="siralama">
+                        {% for kod, ad in siralamalar %}
+                            <option value="{{ kod }}" {% if secili_siralama == kod %}selected{% endif %}>
+                                {{ ad }}
+                            </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-butonlari">
+                    <button type="submit" class="buton ana-buton">Uygula</button>
+                    <a href="/" class="buton temizle-butonu">Temizle</a>
+                </div>
+            </form>
+        </section>
+
+        <section class="sonuc-basligi">
+            <div>
+                <h2>{% if favoriler %}Favoriler{% else %}İlanlar{% endif %}</h2>
+                <p>Toplam {{ ilanlar|length }} ilan gösteriliyor.</p>
+            </div>
+        </section>
+
+        {% if ilanlar %}
+            <section class="ilan-listesi">
+                {% for ilan in ilanlar %}
+                    <article class="ilan-karti" data-ilan-id="{{ ilan.id }}">
+                        <button
+                            type="button"
+                            class="favori-butonu {% if ilan.favori %}favori{% endif %}"
+                            data-ilan-id="{{ ilan.id }}"
+                            aria-label="{% if ilan.favori %}Favorilerden çıkar{% else %}Favorilere ekle{% endif %}"
+                            title="{% if ilan.favori %}Favorilerden çıkar{% else %}Favorilere ekle{% endif %}"
+                        >
+                            {% if ilan.favori %}★{% else %}☆{% endif %}
+                        </button>
+
+                        <div class="ilan-ikon kategori-{{ ilan.kategori }}">{{ ilan.ikon }}</div>
+
+                        <div class="ilan-icerik">
+                            <div class="ilan-ust-bolum">
+                                <div>
+                                    <span class="kategori-etiketi">{{ ilan.kategori_adi }}</span>
+                                    {% if ilan.yeni %}<span class="yeni-etiketi">Yeni</span>{% endif %}
+                                </div>
+                                <span class="kaynak-etiketi kaynak-{{ ilan.kaynak_kodu }}">{{ ilan.kaynak }}</span>
+                            </div>
+
+                            <h3>{{ ilan.baslik }}</h3>
+                            <p class="konum">{{ ilan.sehir }}{% if ilan.ilce %} • {{ ilan.ilce }}{% endif %}</p>
+
+                            <div class="ilan-bilgileri">
+                                <div class="bilgi">
+                                    <span>Satışa esas bedel</span>
+                                    <strong>{{ ilan.bedel_metni() }}</strong>
+                                </div>
+                                <div class="bilgi">
+                                    <span>1. ihale</span>
+                                    <strong>{{ ilan.ihale_tarihi_metni() }}</strong>
+                                </div>
+                                <div class="bilgi">
+                                    <span>2. ihale</span>
+                                    <strong>{{ ilan.ikinci_ihale_tarihi_metni() }}</strong>
+                                </div>
+                            </div>
+
+                            <p class="kurum"><strong>Satış tipi:</strong> {{ ilan.satis_tipi or "Belirtilmemiş" }}</p>
+                            <p class="kurum"><strong>Kurum:</strong> {{ ilan.kurum or "Belirtilmemiş" }}</p>
+
+                            <div class="ilan-alt-bolum">
+                                <span class="ilan-numarasi">İlan No: {{ ilan.ilan_numarasi }}</span>
+                                <a href="{{ ilan.baglanti }}" class="buton kaynak-butonu" target="_blank" rel="noopener noreferrer">
+                                    Kaynakta Aç
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                {% endfor %}
+            </section>
+        {% else %}
+            <section class="bos-sonuc">
+                <div class="bos-ikon">{% if favoriler %}☆{% else %}🔎{% endif %}</div>
+                <h3>{% if favoriler %}Henüz favori ilan yok{% else %}Bu filtrelere uygun ilan bulunamadı{% endif %}</h3>
+                <p>{% if favoriler %}İlan kartlarındaki yıldızlara basarak favori ekleyebilirsin.{% else %}Filtreleri değiştirerek tekrar deneyebilirsin.{% endif %}</p>
+                <a href="/" class="buton ana-buton">Tüm ilanları göster</a>
+            </section>
+        {% endif %}
+    </main>
+
+    <footer>
+        <p>Trakya İhale Takip • Yerel kullanım için geliştirilmiştir.</p>
+        <p class="uyari">İlanların bağlayıcı bilgileri ilgili resmî kaynakta kontrol edilmelidir.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

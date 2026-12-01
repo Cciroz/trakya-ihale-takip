@@ -1,0 +1,484 @@
+:root {
+    --lacivert: #183153;
+    --lacivert-acik: #264b74;
+    --mavi: #2563eb;
+    --arka-plan: #f3f5f8;
+    --beyaz: #ffffff;
+    --yazi: #1f2937;
+    --soluk-yazi: #667085;
+    --kenarlik: #e5e7eb;
+    --yesil: #15803d;
+    --turuncu: #c2410c;
+    --kirmizi: #b42318;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+    background: var(--arka-plan);
+    color: var(--yazi);
+}
+
+a {
+    color: inherit;
+}
+
+.ana-baslik {
+    background: linear-gradient(135deg, var(--lacivert), var(--lacivert-acik));
+    color: var(--beyaz);
+    padding: 30px 20px;
+}
+
+.baslik-icerik {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.ana-baslik h1 {
+    margin: 0;
+    font-size: 31px;
+}
+
+.ana-baslik p {
+    margin: 7px 0 0;
+    color: #dbeafe;
+}
+
+.guncelleme-bilgisi {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 12px 16px;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+.sayfa {
+    width: min(1180px, calc(100% - 32px));
+    margin: 25px auto 60px;
+}
+
+.ozet-alani {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.ozet-karti {
+    background: var(--beyaz);
+    border: 1px solid var(--kenarlik);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ozet-baslik {
+    color: var(--soluk-yazi);
+}
+
+.ozet-karti strong {
+    font-size: 28px;
+    color: var(--lacivert);
+}
+
+.filtre-kutusu {
+    background: var(--beyaz);
+    border: 1px solid var(--kenarlik);
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.filtre-kutusu h2 {
+    margin: 0 0 18px;
+    font-size: 20px;
+}
+
+.filtre-formu {
+    display: grid;
+    grid-template-columns: 1.4fr repeat(3, 1fr);
+    gap: 14px;
+    align-items: end;
+}
+
+.form-alani {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-alani label {
+    font-size: 14px;
+    font-weight: 650;
+}
+
+input,
+select {
+    width: 100%;
+    height: 43px;
+    border: 1px solid #cfd4dc;
+    border-radius: 8px;
+    background: var(--beyaz);
+    color: var(--yazi);
+    padding: 0 12px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 3px solid rgba(37, 99, 235, 0.14);
+    border-color: var(--mavi);
+}
+
+.form-butonlari {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 3px;
+}
+
+.buton {
+    min-height: 41px;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 17px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 650;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.ana-buton {
+    background: var(--mavi);
+    color: var(--beyaz);
+}
+
+.ana-buton:hover {
+    background: #1d4ed8;
+}
+
+.temizle-butonu {
+    background: #eef2f6;
+    color: #344054;
+}
+
+.sonuc-basligi {
+    margin: 28px 0 14px;
+}
+
+.sonuc-basligi h2 {
+    margin: 0;
+}
+
+.sonuc-basligi p {
+    margin: 5px 0 0;
+    color: var(--soluk-yazi);
+}
+
+.ilan-listesi {
+    display: grid;
+    gap: 15px;
+}
+
+.ilan-karti {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    background: var(--beyaz);
+    border: 1px solid var(--kenarlik);
+    border-radius: 14px;
+    overflow: hidden;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+.ilan-karti:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(16, 24, 40, 0.08);
+}
+
+.ilan-ikon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+}
+
+.kategori-arac {
+    background: #dbeafe;
+}
+
+.kategori-konut {
+    background: #ffedd5;
+}
+
+.kategori-arsa {
+    background: #dcfce7;
+}
+
+.ilan-icerik {
+    padding: 19px 21px;
+}
+
+.ilan-ust-bolum {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.kategori-etiketi,
+.yeni-etiketi,
+.kaynak-etiketi {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 5px 9px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.kategori-etiketi {
+    background: #eef2f6;
+    color: #344054;
+}
+
+.yeni-etiketi {
+    background: #dcfce7;
+    color: #166534;
+    margin-left: 5px;
+}
+
+.kaynak-SGK {
+    background: #e0f2fe;
+    color: #075985;
+}
+
+.kaynak-UYAP {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.kaynak-GIB {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.kaynak-ILAN_GOV {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.ilan-karti h3 {
+    margin: 14px 0 5px;
+    font-size: 20px;
+}
+
+.konum {
+    margin: 0;
+    color: var(--soluk-yazi);
+}
+
+.ilan-bilgileri {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 17px;
+}
+
+.bilgi {
+    background: #f8fafc;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.bilgi span {
+    display: block;
+    color: var(--soluk-yazi);
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.bilgi strong {
+    font-size: 14px;
+}
+
+.kurum {
+    color: #475467;
+    font-size: 14px;
+}
+
+.ilan-alt-bolum {
+    border-top: 1px solid var(--kenarlik);
+    padding-top: 15px;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.ilan-numarasi {
+    color: var(--soluk-yazi);
+    font-size: 13px;
+}
+
+.kaynak-butonu {
+    background: var(--lacivert);
+    color: var(--beyaz);
+}
+
+.kaynak-butonu:hover {
+    background: var(--lacivert-acik);
+}
+
+.bos-sonuc {
+    background: var(--beyaz);
+    border: 1px solid var(--kenarlik);
+    border-radius: 14px;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.bos-ikon {
+    font-size: 45px;
+}
+
+.bos-sonuc h3 {
+    margin-bottom: 8px;
+}
+
+.bos-sonuc p {
+    color: var(--soluk-yazi);
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--soluk-yazi);
+    background: var(--beyaz);
+    border-top: 1px solid var(--kenarlik);
+}
+
+footer p {
+    margin: 4px;
+}
+
+.uyari {
+    font-size: 13px;
+}
+.guncelleme-paneli {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 9px;
+}
+
+.sgk-guncelleme-butonu {
+    min-height: 42px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 9px;
+    padding: 9px 16px;
+    background: #ffffff;
+    color: #183153;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        opacity 0.15s ease;
+}
+
+.sgk-guncelleme-butonu:hover:not(:disabled) {
+    background: #dbeafe;
+}
+
+.sgk-guncelleme-butonu:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.guncelleme-durumu {
+    min-height: 18px;
+    max-width: 320px;
+    color: #dbeafe;
+    font-size: 13px;
+    text-align: right;
+}
+
+.guncelleme-durumu.basarili {
+    color: #bbf7d0;
+}
+
+.guncelleme-durumu.hatali {
+    color: #fecaca;
+}
+@media (max-width: 900px) {
+    .filtre-formu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ilan-bilgileri {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .baslik-icerik {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .guncelleme-bilgisi {
+        white-space: normal;
+    }
+
+    .ozet-alani,
+    .filtre-formu {
+        grid-template-columns: 1fr;
+    }
+
+    .ilan-karti {
+        grid-template-columns: 1fr;
+    }
+
+    .ilan-ikon {
+        min-height: 90px;
+    }
+
+    .ilan-alt-bolum {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .kaynak-butonu {
+        width: 100%;
+    }
+.guncelleme-paneli {
+    width: 100%;
+    align-items: stretch;
+}
+
+.guncelleme-durumu {
+    max-width: none;
+    text-align: left;
+}}
