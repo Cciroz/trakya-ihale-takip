@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+SQLAlchemy
+APScheduler
+requests
+beautifulsoup4
+playwright

@@ -1,0 +1,107 @@
+name: İlanları güncelle ve siteyi yayınla
+
+on:
+  # Her gece 00:00 (İstanbul) = 21:00 UTC. GitHub birkaç dakika geciktirebilir.
+  schedule:
+    - cron: "0 21 * * *"
+  # Actions sekmesinden "Run workflow" ile elle başlatmak için
+  workflow_dispatch:
+    inputs:
+      veri_topla:
+        description: "Kaynaklardan yeni veri toplansın mı? (Hayır = sadece siteyi yeniden yayınla)"
+        type: boolean
+        default: true
+  # Sitenin tasarımı değişince veri toplamadan yeniden yayınla
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "export_json.py"
+      - ".github/workflows/**"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: guncelle-ve-yayinla
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    env:
+      TZ: Europe/Istanbul
+      VERI_TOPLA: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.veri_topla) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Önceki veritabanını al (veri dalından)
+        run: |
+          if git fetch --depth=1 origin veri; then
+            git show origin/veri:ilanlar.db > ilanlar.db || rm -f ilanlar.db
+            mkdir -p test_outputs
+            git show origin/veri:tum_kaynaklar_son_guncelleme.json > test_outputs/tum_kaynaklar_son_guncelleme.json 2>/dev/null || true
+          else
+            echo "Henüz veri dalı yok, ilk çalıştırma."
+          fi
+
+      - name: Kütüphaneleri ve Chromium'u kur
+        if: env.VERI_TOPLA == 'true'
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y xvfb
+
+      - name: Kaynaklardan ilanları topla (SGK, ilan.gov.tr, GİB)
+        if: env.VERI_TOPLA == 'true'
+        continue-on-error: true
+        run: |
+          python -c "from app import app"   # tabloyu oluşturur
+          xvfb-run -a python -u sources/all_sources_update.py
+
+      - name: Güncelleme logu
+        if: env.VERI_TOPLA == 'true'
+        run: tail -n 60 test_outputs/tum_kaynaklar_update.log || true
+
+      - name: İlanları JSON'a aktar
+        run: python export_json.py
+
+      - name: Veritabanını sakla (veri dalı)
+        if: env.VERI_TOPLA == 'true'
+        run: |
+          if [ ! -f ilanlar.db ]; then echo "Veritabanı yok, saklanmadı."; exit 0; fi
+          mkdir /tmp/veri
+          cp ilanlar.db site/data/ilanlar.json /tmp/veri/
+          cp test_outputs/tum_kaynaklar_son_guncelleme.json /tmp/veri/ 2>/dev/null || true
+          cp test_outputs/tum_kaynaklar_update.log /tmp/veri/ 2>/dev/null || true
+          cd /tmp/veri
+          git init -q -b veri
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Veri: $(date '+%d.%m.%Y %H:%M')"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" veri
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  yayinla:
+    needs: guncelle
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

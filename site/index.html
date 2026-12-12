@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trakya İhale Takip</title>
+  <meta name="description" content="Trakya ve çevresindeki araç, konut ve arsa ihalelerini tek yerden takip et.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔨</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kap ust-ic">
+      <div class="marka">
+        <span class="logo" aria-hidden="true">🔨</span>
+        <div>
+          <h1>Trakya İhale Takip</h1>
+          <p>SGK, ilan.gov.tr ve GİB ihaleleri tek ekranda</p>
+        </div>
+      </div>
+      <div class="durum" id="durum">
+        <span class="nokta" id="durum-nokta"></span>
+        <span id="durum-metin">Yükleniyor…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="kap">
+    <section class="ozet" aria-label="Özet">
+      <div class="ozet-kart"><span>Gösterilen</span><strong id="sayi-gosterilen">–</strong></div>
+      <div class="ozet-kart"><span>Toplam aktif ilan</span><strong id="sayi-toplam">–</strong></div>
+      <div class="ozet-kart"><span>Bu hafta ihalesi olan</span><strong id="sayi-hafta">–</strong></div>
+      <div class="ozet-kart"><span>Favorilerin</span><strong id="sayi-favori">–</strong></div>
+    </section>
+
+    <section class="filtreler" aria-label="Filtreler">
+      <div class="arama-satiri">
+        <label class="arama">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 104.47 10l4.27 4.27 1.41-1.41-4.27-4.27A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z"/></svg>
+          <input id="arama" type="search" placeholder="Başlık, ilçe, kurum veya ilan no ara…" autocomplete="off">
+        </label>
+        <select id="siralama" aria-label="Sıralama">
+          <option value="yakin">En yakın ihale</option>
+          <option value="yeni">En son eklenen</option>
+          <option value="ucuz">Ucuzdan pahalıya</option>
+          <option value="pahali">Pahalıdan ucuza</option>
+          <option value="az">A → Z</option>
+        </select>
+      </div>
+
+      <div class="cip-grubu" id="sehirler" role="group" aria-label="Şehir"></div>
+      <div class="cip-grubu" id="kategoriler" role="group" aria-label="Kategori"></div>
+
+      <div class="alt-satir">
+        <div class="cip-grubu kucuk" id="kaynaklar" role="group" aria-label="Kaynak"></div>
+        <div class="anahtarlar">
+          <label class="anahtar"><input type="checkbox" id="sadece-favori"><span>★ Sadece favoriler</span></label>
+          <label class="anahtar"><input type="checkbox" id="sadece-yeni"><span>Sadece yeni</span></label>
+          <button class="metin-buton" id="temizle" type="button">Temizle</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="liste" class="liste" aria-live="polite"></section>
+    <div id="daha-fazla-kap" class="daha-fazla-kap" hidden>
+      <button id="daha-fazla" class="buton ikincil" type="button">Daha fazla göster</button>
+    </div>
+  </main>
+
+  <footer class="kap alt">
+    <p id="kaynak-durumlari"></p>
+    <p>İlanlar her gece 00:00'da otomatik güncellenir. Bağlayıcı bilgiler için her zaman ilgili resmî kaynağı kontrol et.</p>
+  </footer>
+
+  <template id="kart-sablon">
+    <article class="kart">
+      <div class="kart-ust">
+        <span class="kategori"></span>
+        <span class="etiketler"></span>
+        <button class="favori" type="button" aria-pressed="false" title="Favorilere ekle">☆</button>
+      </div>
+      <h3 class="baslik"></h3>
+      <p class="konum"></p>
+      <div class="bilgiler">
+        <div><span>Bedel</span><strong class="bedel"></strong></div>
+        <div><span>1. ihale</span><strong class="tarih1"></strong></div>
+        <div><span>2. ihale</span><strong class="tarih2"></strong></div>
+      </div>
+      <p class="detay"></p>
+      <div class="kart-alt">
+        <span class="no"></span>
+        <a class="buton birincil" target="_blank" rel="noopener noreferrer">Kaynakta aç ↗</a>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
