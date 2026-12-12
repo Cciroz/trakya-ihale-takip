@@ -164,6 +164,78 @@ def hata_kaydet(
         pass
 
 
+def sehri_arayarak_sec(
+    sayfa,
+    sehir,
+):
+    """
+    Şehir listesi geç yüklenirse (yavaş bağlantı) arama kutusuna
+    şehir adını yazıp listenin süzülmesini bekler, sonra tekrar seçer.
+    """
+
+    arama_kutusu = sayfa.locator(
+        "igt-fe-dropdown-async-address "
+        "ngx-select input:visible"
+    ).first
+
+    try:
+        if arama_kutusu.count() == 0:
+            ilan_yeri_listesini_ac(sayfa)
+
+        arama_kutusu.fill(
+            sehir,
+            timeout=10000,
+        )
+    except Exception:
+        pass
+
+    for _ in range(6):
+        sayfa.wait_for_timeout(2000)
+
+        if sehri_sec(
+            sayfa,
+            sehir,
+        ):
+            return True
+
+    return False
+
+
+def kategori_sehir_tara_tekrarli(
+    sayfa,
+    kategori,
+    sehir,
+    deneme_sayisi=3,
+):
+    """
+    Geçici hatalarda (zaman aşımı, liste geç yüklenmesi)
+    aynı kategori ve şehri birkaç kez dener.
+    Erişim engeli görülürse tekrar denemez.
+    """
+
+    for deneme in range(
+        1,
+        deneme_sayisi + 1,
+    ):
+        try:
+            return kategori_sehir_tara(
+                sayfa,
+                kategori,
+                sehir,
+            )
+        except Exception as hata:
+            if (
+                deneme == deneme_sayisi
+                or "Erişim kontrolü" in str(hata)
+            ):
+                raise
+
+            print(
+                f"Tekrar denenecek ({deneme}/{deneme_sayisi}): {hata}"
+            )
+            time.sleep(10 * deneme)
+
+
 def kategori_sehir_tara(
     sayfa,
     kategori,
@@ -214,6 +286,9 @@ def kategori_sehir_tara(
         )
 
     if not sehri_sec(
+        sayfa,
+        sehir,
+    ) and not sehri_arayarak_sec(
         sayfa,
         sehir,
     ):
@@ -664,7 +739,7 @@ def main():
                 ):
                     try:
                         bulunanlar = (
-                            kategori_sehir_tara(
+                            kategori_sehir_tara_tekrarli(
                                 sayfa,
                                 kategori,
                                 sehir,

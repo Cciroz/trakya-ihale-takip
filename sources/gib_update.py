@@ -1562,6 +1562,40 @@ def veritabanina_aktar(
     }
 
 
+
+def filtreyi_tara_tekrarli(
+    sayfa,
+    sehir,
+    ihale_bilgisi,
+    deneme_sayisi=3,
+):
+    """
+    Geçici hatalarda (ör. sayfa açılışında zaman aşımı) aynı filtreyi
+    birkaç kez dener. İstek limiti görülürse tekrar denemez.
+    """
+
+    for deneme in range(
+        1,
+        deneme_sayisi + 1,
+    ):
+        try:
+            return filtreyi_tara(
+                sayfa,
+                sehir,
+                ihale_bilgisi,
+            )
+        except Exception as hata:
+            if (
+                deneme == deneme_sayisi
+                or "istek limiti" in sade_metin(str(hata))
+            ):
+                raise
+
+            print(
+                f"Tekrar denenecek ({deneme}/{deneme_sayisi}): {hata}"
+            )
+            time.sleep(15 * deneme)
+
 def main():
     baslangic = datetime.now()
 
@@ -1628,7 +1662,7 @@ def main():
 
                     try:
                         bulunanlar = (
-                            filtreyi_tara(
+                            filtreyi_tara_tekrarli(
                                 sayfa,
                                 sehir,
                                 ihale_bilgisi,
