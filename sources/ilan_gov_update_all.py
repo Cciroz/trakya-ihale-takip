@@ -169,35 +169,59 @@ def sehri_arayarak_sec(
     sehir,
 ):
     """
-    Şehir listesi geç yüklenirse (yavaş bağlantı) arama kutusuna
-    şehir adını yazıp listenin süzülmesini bekler, sonra tekrar seçer.
+    Yedek yöntem: şehir listesindeki öğeyi doğrudan sayfa içinde (DOM)
+    bulup tıklar. Liste geç yüklenirse 15 saniyeye kadar bekler.
+    Bulamazsa listede görünenleri log'a yazar.
     """
 
-    arama_kutusu = sayfa.locator(
-        "igt-fe-dropdown-async-address "
-        "ngx-select input:visible"
-    ).first
+    betik = """(sehir) => {
+        const kucuk = (m) => (m || "").toLocaleLowerCase("tr-TR")
+            .replace(/\\s*\\(\\d+\\)\\s*$/, "").replace(/\\s+/g, " ").trim();
+        const bilesen = document.querySelector("igt-fe-dropdown-async-address");
+        if (!bilesen) return { durum: "bilesen-yok" };
+        let ogeler = [...bilesen.querySelectorAll(".ngx-select__item")];
+        if (!ogeler.length) {
+            const ac = bilesen.querySelector(".ngx-select__toggle");
+            if (ac) { ac.scrollIntoView({ block: "center" }); ac.click(); }
+            return { durum: "acildi" };
+        }
+        const hedef = ogeler.find((o) => kucuk(o.textContent) === kucuk(sehir));
+        if (!hedef) {
+            return { durum: "bulunamadi", adet: ogeler.length,
+                     ornek: ogeler.slice(0, 20).map((o) => o.textContent.trim()) };
+        }
+        hedef.scrollIntoView({ block: "nearest" });
+        hedef.click();
+        return { durum: "secildi" };
+    }"""
 
-    try:
-        if arama_kutusu.count() == 0:
-            ilan_yeri_listesini_ac(sayfa)
+    son_sonuc = None
 
-        arama_kutusu.fill(
-            sehir,
-            timeout=10000,
-        )
-    except Exception:
-        pass
+    for _ in range(8):
+        try:
+            son_sonuc = sayfa.evaluate(
+                betik,
+                sehir,
+            )
+        except Exception as hata:
+            son_sonuc = {
+                "durum": "hata",
+                "hata": str(hata),
+            }
 
-    for _ in range(6):
-        sayfa.wait_for_timeout(2000)
-
-        if sehri_sec(
-            sayfa,
-            sehir,
-        ):
+        if son_sonuc.get("durum") == "secildi":
+            sayfa.wait_for_timeout(3000)
             return True
 
+        sayfa.wait_for_timeout(2000)
+
+    print(
+        f"Yedek şehir seçimi başarısız ({sehir}):",
+        json.dumps(
+            son_sonuc,
+            ensure_ascii=False,
+        )[:1500],
+    )
     return False
 
 
