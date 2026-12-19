@@ -1,0 +1,2168 @@
+Tüm kaynaklar güncelleme logu
+Başlangıç: 2026-12-19T03:00:18.561558
+========================================================================
+TÜM İLAN KAYNAKLARINI GÜNCELLE
+========================================================================
+Başlangıç: 19.12.2026 03:00:18
+Çalışma sırası: SGK → ilan.gov.tr → GİB
+
+========================================================================
+SGK GÜNCELLEMESİ
+========================================================================
+Başlangıç: 19.12.2026 03:00:18
+Dosya: /home/runner/work/trakya-ihale-takip/trakya-ihale-takip/sources/sgk_update.py
+========================================================================
+SGK TEK KOMUT GÜNCELLEME
+========================================================================
+Başlangıç: 19.12.2026 03:00:18
+Veri kaynağı: SGK İcra Satış İlanları
+Hedef şehirler: Edirne, Kırklareli, Tekirdağ, Çanakkale, Balıkesir
+========================================================================
+Kategori taranıyor: arac
+========================================================================
+Sayfa 1 indiriliyor... 10 ilan bulundu.
+Sayfa 2 indiriliyor... 10 ilan bulundu.
+Sayfa 3 indiriliyor... 10 ilan bulundu.
+Sayfa 4 indiriliyor... 10 ilan bulundu.
+Sayfa 5 indiriliyor... 10 ilan bulundu.
+Sayfa 6 indiriliyor... 10 ilan bulundu.
+Sayfa 7 indiriliyor... 10 ilan bulundu.
+Sayfa 8 indiriliyor... 10 ilan bulundu.
+Sayfa 9 indiriliyor... 10 ilan bulundu.
+Sayfa 10 indiriliyor... 10 ilan bulundu.
+Sayfa 11 indiriliyor... 10 ilan bulundu.
+Sayfa 12 indiriliyor... 10 ilan bulundu.
+Sayfa 13 indiriliyor... 10 ilan bulundu.
+Sayfa 14 indiriliyor... 10 ilan bulundu.
+Sayfa 15 indiriliyor... 10 ilan bulundu.
+Sayfa 16 indiriliyor... 10 ilan bulundu.
+Sayfa 17 indiriliyor... 10 ilan bulundu.
+Sayfa 18 indiriliyor... 10 ilan bulundu.
+Sayfa 19 indiriliyor... 10 ilan bulundu.
+Sayfa 20 indiriliyor... 10 ilan bulundu.
+Sayfa 21 indiriliyor... 10 ilan bulundu.
+Sayfa 22 indiriliyor... 10 ilan bulundu.
+Sayfa 23 indiriliyor... 10 ilan bulundu.
+Sayfa 24 indiriliyor... 10 ilan bulundu.
+Sayfa 25 indiriliyor... 10 ilan bulundu.
+Sayfa 26 indiriliyor... 10 ilan bulundu.
+Sayfa 27 indiriliyor... 10 ilan bulundu.
+Sayfa 28 indiriliyor... 10 ilan bulundu.
+Sayfa 29 indiriliyor... 10 ilan bulundu.
+Sayfa 30 indiriliyor... 10 ilan bulundu.
+Sayfa 31 indiriliyor... 10 ilan bulundu.
+Sayfa 32 indiriliyor... 10 ilan bulundu.
+Sayfa 33 indiriliyor... 10 ilan bulundu.
+Sayfa 34 indiriliyor... 10 ilan bulundu.
+Sayfa 35 indiriliyor... 5 ilan bulundu.
+Sonraki sayfa bağlantısı bulunamadı.
+Kategori taraması tamamlandı.
+========================================================================
+Kategori taranıyor: gayrimenkul
+========================================================================
+Sayfa 1 indiriliyor... 10 ilan bulundu.
+Sayfa 2 indiriliyor... 10 ilan bulundu.
+Sayfa 3 indiriliyor... 10 ilan bulundu.
+Sayfa 4 indiriliyor... 10 ilan bulundu.
+Sayfa 5 indiriliyor... 10 ilan bulundu.
+Sayfa 6 indiriliyor... 10 ilan bulundu.
+Sayfa 7 indiriliyor... 1 ilan bulundu.
+Sonraki sayfa bağlantısı bulunamadı.
+Kategori taraması tamamlandı.
+SGK'da okunan toplam ilan: 406
+Hedef şehirlerde bulunan: 14
+  Edirne: 4
+  Kırklareli: 0
+  Tekirdağ: 8
+  Çanakkale: 0
+  Balıkesir: 2
+========================================================================
+HEDEF İLAN DETAYLARI OKUNUYOR
+========================================================================
+[1/14] İlan 32315... Bedford 1985 | 80.000,00 TL
+[2/14] İlan 34059... Peugeot 2015 | 500.000,00 TL
+[3/14] İlan 34060... Peugeot 2011 | 700.000,00 TL
+[4/14] İlan 34132... Citroen 2013 | 550.000,00 TL
+[5/14] İlan 34141... Ford 2012 | 550.000,00 TL
+[6/14] İlan 34170... Fiat 2014 | 450.000,00 TL
+[7/14] İlan 34200... Hyundai 2005 | 200.000,00 TL
+[8/14] İlan 34223... Chevrolet 2012 | 900.000,00 TL
+[9/14] İlan 34268... Dacia 2017 | 800.000,00 TL
+[10/14] İlan 34291... Mitsubishi 1996 | 850.000,00 TL
+[11/14] İlan 33795... Tekirdağ Arsa | 4.000.000,00 TL
+[12/14] İlan 33892... Tekirdağ Arsa | 2.000.000,00 TL
+[13/14] İlan 34031... Tekirdağ Arsa | 1.350.000,00 TL
+[14/14] İlan 34072... Tekirdağ Arsa | 650.000,00 TL
+========================================================================
+GÜNCELLEME SONUCU
+========================================================================
+Eklenen: 1
+Güncellenen: 13
+Değişmeyen: 0
+Pasif yapılan: 0
+Detay hatası: 0
+Süre: 142.1 saniye
+Rapor: /home/runner/work/trakya-ihale-takip/trakya-ihale-takip/test_outputs/sgk_son_guncelleme.json
+SGK güncellemesi başarıyla tamamlandı.
+
+SGK sonucu: Başarılı
+SGK süresi: 142.5 saniye
+SGK eklenen: 1
+SGK güncellenen: 13
+SGK değişmeyen: 0
+
+========================================================================
+ilan.gov.tr GÜNCELLEMESİ
+========================================================================
+Başlangıç: 19.12.2026 03:02:41
+Dosya: /home/runner/work/trakya-ihale-takip/trakya-ihale-takip/sources/ilan_gov_update_all.py
+========================================================================
+ilan.gov.tr TÜM KATEGORİLER VE BEŞ ŞEHİR GÜNCELLEMESİ
+========================================================================
+Kategori: 7
+Şehir: 5
+Toplam filtre sorgusu: 35
+========================================================================
+Arazi, SUV & Pick-Up | Edirne
+========================================================================
+Arazi, SUV & Pick-Up sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Arazi, SUV & Pick-Up sayfası HTTP kodu: 200
+Arazi, SUV & Pick-Up sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Filtrede görünen şehir: Edirne
+Bulunan ilan: 0
+========================================================================
+Arazi, SUV & Pick-Up | Kırklareli
+========================================================================
+Arazi, SUV & Pick-Up sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Arazi, SUV & Pick-Up sayfası HTTP kodu: 200
+Arazi, SUV & Pick-Up sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Filtrede görünen şehir: Kırklareli (1)
+Bulunan ilan: 1
+========================================================================
+Arazi, SUV & Pick-Up | Tekirdağ
+========================================================================
+Arazi, SUV & Pick-Up sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Arazi, SUV & Pick-Up sayfası HTTP kodu: 200
+Arazi, SUV & Pick-Up sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Filtrede görünen şehir: Tekirdağ (1)
+Bulunan ilan: 1
+========================================================================
+Arazi, SUV & Pick-Up | Çanakkale
+========================================================================
+Arazi, SUV & Pick-Up sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Arazi, SUV & Pick-Up sayfası HTTP kodu: 200
+Arazi, SUV & Pick-Up sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Filtrede görünen şehir: Çanakkale (1)
+Bulunan ilan: 1
+========================================================================
+Arazi, SUV & Pick-Up | Balıkesir
+========================================================================
+Arazi, SUV & Pick-Up sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Arazi, SUV & Pick-Up sayfası HTTP kodu: 200
+Arazi, SUV & Pick-Up sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/87/arazi-suv-pick-up?ats=2&currentPage=0
+Filtrede görünen şehir: Balıkesir (1)
+Bulunan ilan: 1
+========================================================================
+Minivan, Panelvan | Edirne
+========================================================================
+Minivan, Panelvan sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Minivan, Panelvan sayfası HTTP kodu: 200
+Minivan, Panelvan sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Filtrede görünen şehir: Edirne
+Bulunan ilan: 0
+========================================================================
+Minivan, Panelvan | Kırklareli
+========================================================================
+Minivan, Panelvan sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Minivan, Panelvan sayfası HTTP kodu: 200
+Minivan, Panelvan sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Filtrede görünen şehir: Kırklareli
+Bulunan ilan: 0
+========================================================================
+Minivan, Panelvan | Tekirdağ
+========================================================================
+Minivan, Panelvan sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Minivan, Panelvan sayfası HTTP kodu: 200
+Minivan, Panelvan sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Filtrede görünen şehir: Tekirdağ (1)
+Bulunan ilan: 1
+========================================================================
+Minivan, Panelvan | Çanakkale
+========================================================================
+Minivan, Panelvan sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Minivan, Panelvan sayfası HTTP kodu: 200
+Minivan, Panelvan sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Filtrede görünen şehir: Çanakkale (2)
+Bulunan ilan: 2
+========================================================================
+Minivan, Panelvan | Balıkesir
+========================================================================
+Minivan, Panelvan sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Minivan, Panelvan sayfası HTTP kodu: 200
+Minivan, Panelvan sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/86/minivan-panelvan?ats=2&currentPage=0
+Filtrede görünen şehir: Balıkesir (1)
+Bulunan ilan: 1
+========================================================================
+Otomobil | Edirne
+========================================================================
+Otomobil sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Otomobil sayfası HTTP kodu: 200
+Otomobil sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Filtrede görünen şehir: Edirne (2)
+Bulunan ilan: 2
+========================================================================
+Otomobil | Kırklareli
+========================================================================
+Otomobil sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Otomobil sayfası HTTP kodu: 200
+Otomobil sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Filtrede görünen şehir: Kırklareli (1)
+Bulunan ilan: 1
+========================================================================
+Otomobil | Tekirdağ
+========================================================================
+Otomobil sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Otomobil sayfası HTTP kodu: 200
+Otomobil sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Filtrede görünen şehir: Tekirdağ (4)
+Bulunan ilan: 4
+========================================================================
+Otomobil | Çanakkale
+========================================================================
+Otomobil sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Otomobil sayfası HTTP kodu: 200
+Otomobil sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Filtrede görünen şehir: Çanakkale (4)
+Bulunan ilan: 4
+========================================================================
+Otomobil | Balıkesir
+========================================================================
+Otomobil sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Otomobil sayfası HTTP kodu: 200
+Otomobil sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/89/otomobil?ats=2&currentPage=0
+Filtrede görünen şehir: Balıkesir (12)
+Bulunan ilan: 12
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka | Edirne
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Ticari Araç ve Ticari Hat-Plaka sayfası HTTP kodu: 200
+Ticari Araç ve Ticari Hat-Plaka sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Filtrede görünen şehir: Edirne (1)
+Bulunan ilan: 1
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka | Kırklareli
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Ticari Araç ve Ticari Hat-Plaka sayfası HTTP kodu: 200
+Ticari Araç ve Ticari Hat-Plaka sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Filtrede görünen şehir: Kırklareli (1)
+Bulunan ilan: 1
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka | Tekirdağ
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Ticari Araç ve Ticari Hat-Plaka sayfası HTTP kodu: 200
+Ticari Araç ve Ticari Hat-Plaka sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Filtrede görünen şehir: Tekirdağ (4)
+Bulunan ilan: 4
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka | Çanakkale
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Ticari Araç ve Ticari Hat-Plaka sayfası HTTP kodu: 200
+Ticari Araç ve Ticari Hat-Plaka sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Filtrede görünen şehir: Çanakkale
+Bulunan ilan: 0
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka | Balıkesir
+========================================================================
+Ticari Araç ve Ticari Hat-Plaka sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Ticari Araç ve Ticari Hat-Plaka sayfası HTTP kodu: 200
+Ticari Araç ve Ticari Hat-Plaka sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/85/ticari-arac-ve-ticari-hat-plaka?ats=2&currentPage=0
+Filtrede görünen şehir: Balıkesir (4)
+Bulunan ilan: 4
+========================================================================
+Arsa | Edirne
+========================================================================
+Arsa sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Arsa sayfası HTTP kodu: 200
+Arsa sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Filtrede görünen şehir: Edirne (9)
+Bulunan ilan: 9
+========================================================================
+Arsa | Kırklareli
+========================================================================
+Arsa sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Arsa sayfası HTTP kodu: 200
+Arsa sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Filtrede görünen şehir: Kırklareli (13)
+Bulunan ilan: 12
+========================================================================
+Arsa | Tekirdağ
+========================================================================
+Arsa sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Arsa sayfası HTTP kodu: 200
+Arsa sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Filtrede görünen şehir: Tekirdağ (21)
+Bulunan ilan: 12
+========================================================================
+Arsa | Çanakkale
+========================================================================
+Arsa sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Arsa sayfası HTTP kodu: 200
+Arsa sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Filtrede görünen şehir: Çanakkale (26)
+Bulunan ilan: 12
+========================================================================
+Arsa | Balıkesir
+========================================================================
+Arsa sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Arsa sayfası HTTP kodu: 200
+Arsa sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/102/arsa?ats=2&currentPage=0
+Filtrede görünen şehir: Balıkesir (61)
+Bulunan ilan: 12
+========================================================================
+Konut | Edirne
+========================================================================
+Konut sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Konut sayfası HTTP kodu: 200
+Konut sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Filtrede görünen şehir: Edirne (28)
+Bulunan ilan: 12
+========================================================================
+Konut | Kırklareli
+========================================================================
+Konut sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Konut sayfası HTTP kodu: 200
+Konut sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Filtrede görünen şehir: Kırklareli (17)
+Bulunan ilan: 12
+========================================================================
+Konut | Tekirdağ
+========================================================================
+Konut sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Konut sayfası HTTP kodu: 200
+Konut sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Filtrede görünen şehir: Tekirdağ (83)
+Bulunan ilan: 12
+========================================================================
+Konut | Çanakkale
+========================================================================
+Konut sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Konut sayfası HTTP kodu: 200
+Konut sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Filtrede görünen şehir: Çanakkale (62)
+Bulunan ilan: 12
+========================================================================
+Konut | Balıkesir
+========================================================================
+Konut sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Konut sayfası HTTP kodu: 200
+Konut sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/14/konut?ats=2&currentPage=0
+Filtrede görünen şehir: Balıkesir (77)
+Bulunan ilan: 12
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe | Edirne
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası HTTP kodu: 200
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Filtrede görünen şehir: Edirne (37)
+Bulunan ilan: 12
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe | Kırklareli
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası HTTP kodu: 200
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Filtrede görünen şehir: Kırklareli (47)
+Bulunan ilan: 12
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe | Tekirdağ
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası HTTP kodu: 200
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Filtrede görünen şehir: Tekirdağ (41)
+Bulunan ilan: 12
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe | Çanakkale
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası HTTP kodu: 200
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Filtrede görünen şehir: Çanakkale (93)
+Bulunan ilan: 12
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe | Balıkesir
+========================================================================
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası açılıyor...
+Adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası HTTP kodu: 200
+Tarla, Tarım Arazisi, Bağ Bahçe sayfası son adres: https://www.ilan.gov.tr/ilan/kategori/95/tarla-tarim-arazisi-bag-bahce?ats=2&currentPage=0
+Filtrede görünen şehir: Balıkesir (111)
+Bulunan ilan: 12
+========================================================================
+İLAN DETAYLARI OKUNUYOR
+========================================================================
+Toplam ilan: 218
+[1/218] Kırklareli | Arazi, SUV & Pick-Up | 2306601
+Başlık: 2016 Model NISSAN Marka Qashqaı Tipli araç icradan satılacaktır
+Kurum: LÜLEBURGAZ 2. İCRA DAİRESİ
+Bedel: 1.200.000 ₺
+1. ihale: 2026-12-28T14:23:00
+2. ihale: 2027-01-28T14:23:00
+[2/218] Tekirdağ | Arazi, SUV & Pick-Up | 2327993
+Başlık: 2013 Model AUDI Marka Q5 Tipli araç icradan satılacaktır
+Kurum: TEKİRDAĞ İCRA DAİRESİ
+Bedel: 1.100.000 ₺
+1. ihale: 2027-01-27T10:23:00
+2. ihale: 2027-02-24T10:23:00
+[3/218] Çanakkale | Arazi, SUV & Pick-Up | 2290494
+Başlık: 2017 Model HYUNDAİ Marka TUCSON Tipli araç icradan satılacaktır
+Kurum: LAPSEKİ İCRA DAİRESİ
+Bedel: 1.350.000 ₺
+1. ihale: 2027-01-06T14:45:00
+2. ihale: 2027-02-05T14:45:00
+[4/218] Balıkesir | Arazi, SUV & Pick-Up | 2267587
+Başlık: 2017 model SUZUKİ marka VİTARA GLX model araç icradan satılıktır
+Kurum: EDREMİT İCRA DAİRESİ
+Bedel: 1.265.000 ₺
+1. ihale: 2026-12-17T10:15:00
+2. ihale: 2027-01-19T10:15:00
+[5/218] Tekirdağ | Minivan, Panelvan | 2271383
+Başlık: 2024 Model, FIAT Marka Doblo Combi Tipli araç icradan satılacaktır
+Kurum: TEKİRDAĞ İCRA DAİRESİ
+Bedel: 1.300.000 ₺
+1. ihale: 2026-12-22T10:13:00
+2. ihale: 2027-01-19T10:13:00
+[6/218] Çanakkale | Minivan, Panelvan | 2288362
+Başlık: 2025 Model VOLKSWAGEN Marka araç icradan satılacaktır
+Kurum: AYVACIK İCRA DAİRESİ
+Bedel: 1.250.000 ₺
+1. ihale: 2026-12-15T12:11:00
+2. ihale: 2027-01-15T12:11:00
+[7/218] Çanakkale | Minivan, Panelvan | 2265119
+Başlık: 2024 Model OPEL Marka Combo Tipli araç icradan satılacaktır
+Kurum: LAPSEKİ İCRA DAİRESİ
+Bedel: 1.500.000 ₺
+1. ihale: 2026-12-18T14:45:00
+2. ihale: 2027-01-15T14:45:00
+[8/218] Balıkesir | Minivan, Panelvan | 2328560
+Başlık: 2021 model BMC marka araç icradan satılıktır
+Kurum: İVRİNDİ İCRA DAİRESİ
+Bedel: 1.700.000 ₺
+1. ihale: 2027-02-09T13:50:00
+2. ihale: 2027-03-12T13:50:00
+[9/218] Edirne | Otomobil | 2321937
+Başlık: 2023 Model BMW Marka G6E Tipli araç icradan satılacaktır
+Kurum: EDİRNE İCRA DAİRESİ
+Bedel: 5.100.000 ₺
+1. ihale: 2027-03-08T14:09:00
+2. ihale: 2027-04-07T14:09:00
+[10/218] Edirne | Otomobil | 2322058
+Başlık: 2025 Model VOLKSWAGEN Marka TAIGO tipli araç icradan satılacaktır
+Kurum: EDİRNE İCRA DAİRESİ
+Bedel: 1.680.000 ₺
+1. ihale: 2027-03-11T14:55:00
+2. ihale: 2027-04-09T14:55:00
+[11/218] Kırklareli | Otomobil | 2284151
+Başlık: 2024 Model OPEL Marka araç icradan satılacaktır
+Kurum: BABAESKİ İCRA DAİRESİ
+Bedel: 960.000 ₺
+1. ihale: 2027-01-05T11:20:00
+2. ihale: 2027-02-05T11:20:00
+[12/218] Tekirdağ | Otomobil | 2323648
+Başlık: 2013 Model PORSCHE Marka araç icradan satılacaktır
+Kurum: TEKİRDAĞ İCRA DAİRESİ
+Bedel: 2.000.000 ₺
+1. ihale: 2027-01-20T14:07:00
+2. ihale: 2027-02-17T14:07:00
+[13/218] Tekirdağ | Otomobil | 2310116
+Başlık: 2023 Model CITROEN Marka C4 X Tipli araç icradan satılacaktır
+Kurum: ÇORLU İCRA DAİRESİ
+Bedel: 1.300.000 ₺
+1. ihale: 2027-01-08T11:00:00
+2. ihale: 2027-02-08T11:00:00
+[14/218] Tekirdağ | Otomobil | 2275208
+Başlık: 2016 Model VOLKSWAGEN Marka PASSAT Tipli araç icradan satılacaktır
+Kurum: TEKİRDAĞ İCRA DAİRESİ
+Bedel: 1.200.000 ₺
+1. ihale: 2026-12-23T13:36:00
+2. ihale: 2027-01-21T13:36:00
+[15/218] Tekirdağ | Otomobil | 2275384
+Başlık: 2022 Model DODGE Marka CHALLENGER Tipli araç icradan satılacaktır
+Kurum: TEKİRDAĞ İCRA DAİRESİ
+Bedel: 6.500.000 ₺
+1. ihale: 2027-01-12T10:37:00
+2. ihale: 2027-02-09T10:37:00
+[16/218] Çanakkale | Otomobil | 2326338
+Başlık: 2024 Model FIAT Marka EGEA CROSS Tipli araç icradan satılacaktır
+Kurum: ÇANAKKALE İCRA DAİRESİ
+Bedel: 1.210.000 ₺
+1. ihale: 2027-01-06T14:46:00
+2. ihale: 2027-02-02T14:46:00
+[17/218] Çanakkale | Otomobil | 2300068
+Başlık: 2024 Model RENAULT Marka CLİO Tipli araç icradan satılacaktır
+Kurum: LAPSEKİ İCRA DAİRESİ
+Bedel: 1.200.000 ₺
+1. ihale: 2027-01-14T14:25:00
+2. ihale: 2027-02-18T14:25:00
+[18/218] Çanakkale | Otomobil | 2283264
+Başlık: 2024 Model FIAT Marka araç icradan satılacaktır
+Kurum: BAYRAMİÇ İCRA DAİRESİ
+Bedel: 721.500 ₺
+1. ihale: 2026-12-29T11:59:00
+2. ihale: 2027-01-21T11:59:00
+[19/218] Çanakkale | Otomobil | 2283269
+Başlık: 2017 Model SKODA Marka SUPERB Tipli araç mahkemeden satılacaktır
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 1.650.000 ₺
+1. ihale: 2026-12-18T10:03:00
+2. ihale: 2026-12-25T10:03:00
+[20/218] Balıkesir | Otomobil | 2328552
+Başlık: 2017 model VOLKSWAGEN marka araç icradan satılıktır
+Kurum: İVRİNDİ İCRA DAİRESİ
+Bedel: 1.450.000 ₺
+1. ihale: 2027-02-11T12:30:00
+2. ihale: 2027-03-15T12:30:00
+[21/218] Balıkesir | Otomobil | 2324730
+Başlık: 2024 Model HYUNDAI marka araç icradan satılıktır
+Kurum: EDREMİT İCRA DAİRESİ
+Bedel: 1.700.000 ₺
+1. ihale: 2027-02-11T10:15:00
+2. ihale: 2027-03-11T10:15:00
+[22/218] Balıkesir | Otomobil | 2303195
+Başlık: 2015 model AUDI marka A5 SPORTBACK model araç icradan satılıktır
+Kurum: BURHANİYE İCRA DAİRESİ
+Bedel: 1.750.000 ₺
+1. ihale: 2027-01-19T14:59:00
+2. ihale: 2027-02-18T14:59:00
+[23/218] Balıkesir | Otomobil | 2303095
+Başlık: 2022 model FORD marka PUMA STYLE 1.0 ECOBOOST 125 7AT araç icradan satılıktır
+Kurum: BALIKESİR İCRA DAİRESİ
+Bedel: 1.335.000 ₺
+1. ihale: 2026-12-29T12:08:00
+2. ihale: 2027-01-21T12:08:00
+[24/218] Balıkesir | Otomobil | 2301213
+Başlık: 2024 Model FIAT marka araç icradan satılıktır
+Kurum: BALIKESİR İCRA DAİRESİ
+Bedel: 1.230.000 ₺
+1. ihale: 2026-12-22T10:58:00
+2. ihale: 2027-01-14T10:58:00
+[25/218] Balıkesir | Otomobil | 2299311
+Başlık: 2024 model FIAT marka araç icradan satılıktır
+Kurum: İVRİNDİ İCRA DAİRESİ
+Bedel: 1.000.000 ₺
+1. ihale: 2027-01-07T14:30:00
+2. ihale: 2027-02-05T14:30:00
+[26/218] Balıkesir | Otomobil | 2297397
+Başlık: 2015 Model FIAT marka araç icradan satılıktır
+Kurum: İVRİNDİ İCRA DAİRESİ
+Bedel: 350.000 ₺
+1. ihale: 2026-12-23T14:30:00
+2. ihale: 2027-01-22T14:30:00
+[27/218] Balıkesir | Otomobil | 2293965
+Başlık: 2022 model OPEL marka araç icradan satılıktır
+Kurum: BANDIRMA 2. İCRA DAİRESİ
+Bedel: 1.340.000 ₺
+1. ihale: 2026-12-14T14:39:00
+2. ihale: 2027-01-12T14:39:00
+[28/218] Balıkesir | Otomobil | 2288977
+Başlık: 2025 Model MG marka araç icradan satılıktır
+Kurum: BALIKESİR İCRA DAİRESİ
+Bedel: 2.485.000 ₺
+1. ihale: 2026-12-29T11:02:00
+2. ihale: 2027-01-26T11:02:00
+[29/218] Balıkesir | Otomobil | 2285172
+Başlık: 2017 Model CITROEN marka araç icradan satılıktır
+Kurum: İVRİNDİ İCRA DAİRESİ
+Bedel: 450.000 ₺
+1. ihale: 2026-12-15T14:15:00
+2. ihale: 2027-01-15T14:15:00
+[30/218] Balıkesir | Otomobil | 2278220
+Başlık: 2015 Model PEUGEOT marka araç icradan satılıktır
+Kurum: DURSUNBEY İCRA DAİRESİ
+Bedel: 950.000 ₺
+1. ihale: 2026-12-14T13:47:00
+2. ihale: 2027-01-06T13:47:00
+[31/218] Balıkesir | Otomobil | 2273703
+Başlık: 2023 model MERCEDES-BENZ marka araç icradan satılıktır
+Kurum: 114/4) İlan Bilgileri İlan Sahibi EDREMİT İCRA DAİRESİ
+Bedel: 3.850.000 ₺
+1. ihale: 2026-12-22T10:15:00
+2. ihale: 2027-01-19T10:15:00
+[32/218] Edirne | Ticari Araç ve Ticari Hat-Plaka | 2302318
+Başlık: 2024 Model ISUZU Marka NPD3D Tipli araç icradan satılacaktır (çoklu satış)
+Kurum: EDİRNE İCRA DAİRESİ
+Bedel: 4.350.000 ₺
+1. ihale: 2027-02-11T10:10:00
+2. ihale: 2027-03-11T10:10:00
+[33/218] Kırklareli | Ticari Araç ve Ticari Hat-Plaka | 2296373
+Başlık: 2017 Model FORD Marka araç Ticari Plakası ile icradan satılacaktır
+Kurum: LÜLEBURGAZ 2. İCRA DAİRESİ
+Bedel: 3.540.000 ₺
+1. ihale: 2026-12-21T14:21:00
+2. ihale: 2027-01-21T14:21:00
+[34/218] Tekirdağ | Ticari Araç ve Ticari Hat-Plaka | 2325500
+Başlık: 2025 Model RENAULT Marka YENİ MASTER Tipli araç icradan satılacaktır
+Kurum: ÇERKEZKÖY İCRA DAİRESİ
+Bedel: 1.600.000 ₺
+1. ihale: 2027-01-20T11:04:00
+2. ihale: 2027-02-16T11:04:00
+[35/218] Tekirdağ | Ticari Araç ve Ticari Hat-Plaka | 2292654
+Başlık: 2013 model İveco çekici icradan satılacaktır
+Kurum: ÇORLU İCRA DAİRESİ
+Bedel: 1.100.000 ₺
+1. ihale: 2027-01-18T14:51:00
+2. ihale: 2027-02-18T14:51:00
+[36/218] Tekirdağ | Ticari Araç ve Ticari Hat-Plaka | 2292599
+Başlık: 2013 model İveco çekici icradan satılacaktır
+Kurum: ÇORLU İCRA DAİRESİ
+Bedel: 1.000.000 ₺
+1. ihale: 2027-01-18T13:44:00
+2. ihale: 2027-02-18T13:44:00
+[37/218] Tekirdağ | Ticari Araç ve Ticari Hat-Plaka | 2283811
+Başlık: 2022 Model KIA Marka K2500 Tipli araç icradan satılacaktır
+Kurum: TEKİRDAĞ İCRA DAİRESİ
+Bedel: 1.000.000 ₺
+1. ihale: 2027-01-08T11:15:00
+2. ihale: 2027-02-12T11:15:00
+[38/218] Balıkesir | Ticari Araç ve Ticari Hat-Plaka | 2322600
+Başlık: 2008 model MERCEDES-BENZ marka araç icradan satılıktır
+Kurum: EDREMİT İCRA DAİRESİ
+Bedel: 1.250.000 ₺
+1. ihale: 2027-02-18T10:20:00
+2. ihale: 2027-03-18T10:20:00
+[39/218] Balıkesir | Ticari Araç ve Ticari Hat-Plaka | 2309530
+Başlık: 2023 model FORD marka kamyonet icradan satılıktır
+Kurum: EDREMİT İCRA DAİRESİ
+Bedel: 1.200.000 ₺
+1. ihale: 2027-01-14T11:11:00
+2. ihale: 2027-02-11T11:11:00
+[40/218] Balıkesir | Ticari Araç ve Ticari Hat-Plaka | 2290747
+Başlık: 2025 Model BMC marka araç icradan satılıktır
+Kurum: İVRİNDİ İCRA DAİRESİ
+Bedel: 2.000.000 ₺
+1. ihale: 2027-01-13T11:57:00
+2. ihale: 2027-02-12T11:57:00
+[41/218] Balıkesir | Ticari Araç ve Ticari Hat-Plaka | 2282001
+Başlık: 2014 Model IVECO marka kamyon icradan satılıktır
+Kurum: EDREMİT İCRA DAİRESİ
+Bedel: 1.200.000 ₺
+1. ihale: 2026-12-22T11:25:00
+2. ihale: 2027-01-19T11:25:00
+[42/218] Edirne | Arsa | 2318467
+Başlık: Edirne Merkez Arnavutköy Mahallesi'nde 2.144 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 30.017.680 ₺
+1. ihale: 2027-01-13T11:12:00
+2. ihale: 2027-02-11T11:12:00
+[43/218] Edirne | Arsa | 2316875
+Başlık: Edirne Merkez Sabuni Mahallesi'nde 414 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 12.500.000 ₺
+1. ihale: 2026-12-16T12:05:00
+2. ihale: 2027-01-13T12:05:00
+[44/218] Edirne | Arsa | 2314414
+Başlık: Edirne Uzunköprü Mescit Mahallesi'nde 22.400 m² arsa mahkemeden satılacaktır
+Kurum: İcra/Satış Birimi
+Bedel: 33.600.915 ₺
+1. ihale: 2027-01-26T12:22:00
+2. ihale: 2027-02-18T12:22:00
+[45/218] Edirne | Arsa | 2311347
+Başlık: Edirne Merkez Dörtkaya Mahallesi'nde 680 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 27.200.000 ₺
+1. ihale: 2027-01-06T11:32:00
+2. ihale: 2027-02-03T11:32:00
+[46/218] Edirne | Arsa | 2309119
+Başlık: Edirne Keşan Aşağı Zaferiye Mahallesi'nde 323 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi KEŞAN SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 4.500.000 ₺
+1. ihale: 2026-12-30T10:58:00
+2. ihale: 2027-01-26T10:58:00
+[47/218] Edirne | Arsa | 2296423
+Başlık: Edirne Keşan Yukarı Zaferiye Mahallesi'nde 3.906 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KEŞAN SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 70.000.000 ₺
+1. ihale: 2027-01-13T10:42:00
+2. ihale: 2027-02-10T10:42:00
+[48/218] Edirne | Arsa | 2275514
+Başlık: Edirne Uzunköprü Bayramlı Köyü'nde 1.579 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İcra/Satış Birimi
+Bedel: 1.566.000 ₺
+1. ihale: 2027-02-23T10:00:00
+2. ihale: 2027-03-23T10:00:00
+[49/218] Edirne | Arsa | 2231316
+Başlık: Edirne Uzunköprü'de 4.224 m² arsa mahkemeden satılıktır
+Kurum: İcra/Satış Birimi
+Bedel: 13.480.000 ₺
+1. ihale: 2027-01-04T13:40:00
+2. ihale: 2027-02-05T13:40:00
+[50/218] Edirne | Arsa | 2187369
+Başlık: Edirne Havsa Yeni Mahallesi'nde 4.500 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 11.250.000 ₺
+1. ihale: 2027-01-15T10:00:00
+2. ihale: 2027-02-09T10:00:00
+[51/218] Kırklareli | Arsa | 2326151
+Başlık: Kırklareli Lüleburgaz İstiklal Mahallesi'nde 3.744 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi LÜLEBURGAZ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 56.000.000 ₺
+1. ihale: 2026-12-31T11:32:00
+2. ihale: 2027-01-26T11:32:00
+[52/218] Kırklareli | Arsa | 2314877
+Başlık: Kırklareli Babaeski Sinanlı Köyü'nde 1.706 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 7.143.049 ₺
+1. ihale: 2027-01-08T13:45:00
+2. ihale: 2027-02-09T13:45:00
+[53/218] Kırklareli | Arsa | 2312626
+Başlık: Kırklareli Merkez Kocahıdır Mahallesi'nde 2.240 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KIRKLARELİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 6.461.696 ₺
+1. ihale: 2026-12-30T13:49:00
+2. ihale: 2027-01-22T13:49:00
+[54/218] Kırklareli | Arsa | 2312623
+Başlık: Kırklareli Merkez Kocahıdır Mahallesi'nde 875 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KIRKLARELİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.187.500 ₺
+1. ihale: 2026-12-30T12:11:00
+2. ihale: 2027-01-22T12:11:00
+[55/218] Kırklareli | Arsa | 2306213
+Başlık: Kırklareli Lüleburgaz Emirali Köyü'nde 4.203 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi LÜLEBURGAZ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 6.150.000 ₺
+1. ihale: 2026-12-18T10:13:00
+2. ihale: 2027-01-19T10:13:00
+[56/218] Kırklareli | Arsa | 2304613
+Başlık: Kırklareli Merkez Eriklice Köyü'nde 1.166 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi KIRKLARELİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 4.836.577 ₺
+1. ihale: 2026-12-23T13:36:00
+2. ihale: 2027-01-15T13:36:00
+[57/218] Kırklareli | Arsa | 2297149
+Başlık: Kırklareli Merkez Koruköy Köyü'nde 7.000 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi KIRKLARELİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 7.000.000 ₺
+1. ihale: 2026-12-18T13:35:00
+2. ihale: 2027-01-12T13:35:00
+[58/218] Kırklareli | Arsa | 2295841
+Başlık: Kırklareli Lüleburgaz Karaağaç Köyü'nde 525 m² arsa icradan satılacaktır
+Kurum: LÜLEBURGAZ 1. İCRA DAİRESİ
+Bedel: 1.500.000 ₺
+1. ihale: 2027-01-21T12:24:00
+2. ihale: 2027-02-16T12:24:00
+[59/218] Kırklareli | Arsa | 2292520
+Başlık: Kırklareli ili Pınarhisar ilçesinde 4.246,18 m2 arsa satılacaktır
+Kurum: 12 11 2026 İlan Bilgileri İlan Sahibi PINARHİSAR SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 10.000.000 ₺
+1. ihale: 2026-12-30T12:29:00
+2. ihale: 2027-01-27T12:29:00
+[60/218] Kırklareli | Arsa | 2286086
+Başlık: Kırklareli Vize Küçükyayla Köyü'nde 2.178 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi VİZE SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 5.446.625 ₺
+1. ihale: 2026-12-22T10:27:00
+2. ihale: 2027-01-19T10:27:00
+[61/218] Kırklareli | Arsa | 2277040
+Başlık: Kırklareli Vize Devlet Mahallesi'nde 114 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi VİZE SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 8.643.000 ₺
+1. ihale: 2026-12-15T10:41:00
+2. ihale: 2027-01-13T10:41:00
+[62/218] Kırklareli | Arsa | 2275503
+Başlık: Kırklareli Lüleburgaz Zafer Mahallesi'nde 248 m² arsanın 10883559/24889000 hissesi icradan satılacaktır (çoklu satış)
+Kurum: LÜLEBURGAZ 1. İCRA DAİRESİ
+Bedel: 3.279.629 ₺
+1. ihale: 2027-01-14T10:55:00
+2. ihale: 2027-02-18T10:55:00
+[63/218] Tekirdağ | Arsa | 2325418
+Başlık: Tekirdağ Süleymanpaşa Oğuzlu Mahallesi'nde 14.954 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 10.076.286 ₺
+1. ihale: 2027-01-19T11:36:00
+2. ihale: 2027-02-16T11:36:00
+[64/218] Tekirdağ | Arsa | 2324766
+Başlık: Tekirdağ Süleymanpaşa Karabezirgan Mahallesi'nde 428 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 1.178.815 ₺
+1. ihale: 2027-01-11T14:26:00
+2. ihale: 2027-01-18T14:26:00
+[65/218] Tekirdağ | Arsa | 2324744
+Başlık: Tekirdağ Hayrabolu İlyas Mahallesi'nde 323 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi HAYRABOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 3.735.000 ₺
+1. ihale: 2027-01-06T14:27:00
+2. ihale: 2027-01-29T14:27:00
+[66/218] Tekirdağ | Arsa | 2319842
+Başlık: Tekirdağ Ergene Kırkgöz Mahallesi'nde 771 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 3.550.878 ₺
+1. ihale: 2027-01-06T10:48:00
+2. ihale: 2027-02-04T10:48:00
+[67/218] Tekirdağ | Arsa | 2316733
+Başlık: Tekirdağ Çorlu Nusratiye Mahallesi'nde 4.239 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 26.673.490 ₺
+1. ihale: 2027-01-07T10:43:00
+2. ihale: 2027-02-04T10:43:00
+[68/218] Tekirdağ | Arsa | 2314926
+Başlık: Tekirdağ Şarköy Kocaali Mahallesi'nde 651 m² arsanın 1/2 hissesi icradan satılacaktır
+Kurum: ŞARKÖY İCRA DAİRESİ
+Bedel: 3.258.550 ₺
+1. ihale: 2027-02-16T10:32:00
+2. ihale: 2027-03-11T10:32:00
+[69/218] Tekirdağ | Arsa | 2311776
+Başlık: Tekirdağ Marmaraereğlisi Dereağzı Mahallesi'nde 2.716 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi MARMARAEREĞLİSİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 1.539.503 ₺
+1. ihale: 2026-12-28T14:18:00
+2. ihale: 2027-01-25T14:18:00
+[70/218] Tekirdağ | Arsa | 2311176
+Başlık: Tekirdağ Hayrabolu Çerkezmüsellim Mahallesi'nde 1.538 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi HAYRABOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.460.000 ₺
+1. ihale: 2027-01-01T10:12:00
+2. ihale: 2027-02-01T10:12:00
+[71/218] Tekirdağ | Arsa | 2308388
+Başlık: Tekirdağ Süleymanpaşa Işıklar Mahallesi'nde 914 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.828.580 ₺
+1. ihale: 2027-01-05T12:14:00
+2. ihale: 2027-02-04T12:14:00
+[72/218] Tekirdağ | Arsa | 2304609
+Başlık: Tekirdağ Hayrabolu Hisar Mahallesi'nde 453 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi HAYRABOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 4.415.000 ₺
+1. ihale: 2026-12-23T11:30:00
+2. ihale: 2027-01-15T11:30:00
+[73/218] Tekirdağ | Arsa | 2302133
+Başlık: Tekirdağ Ergene Misinli Mahallesi'nde 7.331 m² OSB arsası icradan satılacaktır
+Kurum: ÇORLU İCRA DAİRESİ
+Bedel: 58.655.920 ₺
+1. ihale: 2027-01-11T14:05:00
+2. ihale: 2027-02-11T14:05:00
+[74/218] Tekirdağ | Arsa | 2288638
+Başlık: Tekirdağ Süleymanpaşa Aydoğdu Mahallesi'nde 101 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 8.771.760 ₺
+1. ihale: 2026-12-22T14:04:00
+2. ihale: 2027-01-19T14:04:00
+[75/218] Çanakkale | Arsa | 2328608
+Başlık: Çanakkale Yenice Çınarcık Köyü'nde 3.336 m² arsa mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi YENİCE (ÇANAKKALE) SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 8.243.458 ₺
+1. ihale: 2027-02-02T13:41:00
+2. ihale: 2027-03-08T13:41:00
+[76/218] Çanakkale | Arsa | 2327494
+Başlık: Çanakkale Biga Balıklıçeşme Köyü'nde 550 m² arsa icradan satılacaktır
+Kurum: BİGA İCRA DAİRESİ
+Bedel: 1.485.297 ₺
+1. ihale: 2027-02-08T14:15:00
+2. ihale: 2027-02-15T14:15:00
+[77/218] Çanakkale | Arsa | 2326281
+Başlık: Çanakkale Biga Çeşmealtı Köyü'nde 297 m² Villa arsası mahkemeden satılacaktır
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 1.785.300 ₺
+1. ihale: 2027-01-26T14:53:00
+2. ihale: 2027-02-02T14:53:00
+[78/218] Çanakkale | Arsa | 2321030
+Başlık: Çanakkale Biga Hacıpehlivan Köyü'nde 1.239 m² arsa icradan satılacaktır
+Kurum: BİGA İCRA DAİRESİ
+Bedel: 2.292.372 ₺
+1. ihale: 2027-01-25T14:45:00
+2. ihale: 2027-02-01T14:45:00
+[79/218] Çanakkale | Arsa | 2321024
+Başlık: Çanakkale Biga Çeşmealtı Köyü'nde 290 m² arsa icradan satılacaktır
+Kurum: BİGA İCRA DAİRESİ
+Bedel: 1.527.645 ₺
+1. ihale: 2027-01-25T14:15:00
+2. ihale: 2027-02-01T14:15:00
+[80/218] Çanakkale | Arsa | 2316521
+Başlık: Çanakkale Bayramiç Kutluoba Köyü'nde 557 m² arsa icradan satılacaktır
+Kurum: BAYRAMİÇ İCRA DAİRESİ
+Bedel: 1.702.030 ₺
+1. ihale: 2027-01-06T11:44:00
+2. ihale: 2027-02-04T11:44:00
+[81/218] Çanakkale | Arsa | 2312751
+Başlık: Çanakkale Ayvacık Paşaköy Köyü'nde 740 m² arsa icradan satılacaktır
+Kurum: AYVACIK İCRA DAİRESİ
+Bedel: 18.512.250 ₺
+1. ihale: 2027-01-06T11:28:00
+2. ihale: 2027-02-08T11:28:00
+[82/218] Çanakkale | Arsa | 2312564
+Başlık: Çanakkale Ayvacık Ümmühan Mahallesi'nde 329 m² arsa icradan satılacaktır
+Kurum: AYVACIK İCRA DAİRESİ
+Bedel: 2.309.650 ₺
+1. ihale: 2027-01-19T10:47:00
+2. ihale: 2027-02-19T10:47:00
+[83/218] Çanakkale | Arsa | 2311283
+Başlık: Çanakkale Lapseki Cumhuriyet Mahallesi'nde 190 m² arsa icradan satılacaktır
+Kurum: LAPSEKİ İCRA DAİRESİ
+Bedel: 1.330.000 ₺
+1. ihale: 2027-02-08T14:45:00
+2. ihale: 2027-03-09T14:45:00
+[84/218] Çanakkale | Arsa | 2309607
+Başlık: Çanakkale Ezine Kızıltepe Köyü'nde 36 m² arsa mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi EZİNE SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 210.000 ₺
+1. ihale: 2027-01-26T10:31:00
+2. ihale: 2027-02-23T10:31:00
+[85/218] Çanakkale | Arsa | 2307117
+Başlık: Çanakkale Biga Harmanlı Köyü'nde 632 m² arsa mahkemeden satılacaktır
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 1.264.000 ₺
+1. ihale: 2027-01-19T12:30:00
+2. ihale: 2027-01-26T12:30:00
+[86/218] Çanakkale | Arsa | 2303105
+Başlık: Çanakkale Çan Halilağa Köyü'nde 1.044 m² arsa mahkemeden satılacaktır
+Kurum: 01/2027 - 14:44 Bitiş Tarih ve Saati : 04/02/2027 - 14:44 23/11/2026 İlan Bilgileri İlan Sahibi ÇAN SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.589.041 ₺
+1. ihale: 2026-12-30T14:44:00
+2. ihale: 2027-01-28T14:44:00
+[87/218] Balıkesir | Arsa | 2327804
+Başlık: Balıkesir Gönen'de 12.529 m² arsa mahkemeden satılıktır
+Kurum: İlan Bilgileri İlan Sahibi GÖNEN SULH HUKUK MAHKEMESİ
+Bedel: 6.891.049 ₺
+1. ihale: 2027-01-14T10:51:00
+2. ihale: 2027-02-11T10:51:00
+[88/218] Balıkesir | Arsa | 2327473
+Başlık: Balıkesir Manyas'ta 538 m² arsa mahkemeden satılıktır
+Kurum: İlan Bilgileri İlan Sahibi MANYAS SULH HUKUK MAHKEMESİ
+Bedel: 1.909.000 ₺
+1. ihale: 2027-02-09T10:47:00
+2. ihale: 2027-03-09T10:47:00
+[89/218] Balıkesir | Arsa | 2326079
+Başlık: Balıkesir Manyas'ta 22.375 m² arsa mahkemeden satılıktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi MANYAS SULH HUKUK MAHKEMESİ
+Bedel: 3.580.000 ₺
+1. ihale: 2027-02-18T11:25:00
+2. ihale: 2027-03-18T11:25:00
+[90/218] Balıkesir | Arsa | 2324883
+Başlık: Balıkesir Burhaniye'de 58 m² arsa mahkemeden satılıktır
+Kurum: İcra/Satış Birimi
+Bedel: 3.950.000 ₺
+1. ihale: 2027-01-06T12:27:00
+2. ihale: 2027-02-08T12:27:00
+[91/218] Balıkesir | Arsa | 2324670
+Başlık: Balıkesir Manyas'da 866 m² arsa mahkemeden satılıktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi MANYAS SULH HUKUK MAHKEMESİ
+Bedel: 1.039.896 ₺
+1. ihale: 2027-02-18T10:16:00
+2. ihale: 2027-03-18T10:16:00
+[92/218] Balıkesir | Arsa | 2321411
+Başlık: Balıkesir Edremit'de 2.906 m² arsa mahkemeden satılıktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi EDREMİT SULH HUKUK MAHKEMESİ
+Bedel: 53.773.765 ₺
+1. ihale: 2027-01-06T10:34:00
+2. ihale: 2027-02-04T10:34:00
+[93/218] Balıkesir | Arsa | 2321177
+Başlık: Balıkesir Bandırma'da 159 m² arsa icradan satılıktır
+Kurum: BANDIRMA 3. İCRA DAİRESİ
+Bedel: 2.957.965 ₺
+1. ihale: 2027-03-08T13:32:00
+2. ihale: 2027-04-05T13:32:00
+[94/218] Balıkesir | Arsa | 2321175
+Başlık: Balıkesir Susurluk'ta 4.940 m² arsalı harap ev mahkemeden satılıktır
+Kurum: İlan Bilgileri İlan Sahibi SUSURLUK SULH HUKUK MAHKEMESİ
+Bedel: 1.976.000 ₺
+1. ihale: 2027-01-26T14:15:00
+2. ihale: 2027-02-18T14:15:00
+[95/218] Balıkesir | Arsa | 2317793
+Başlık: Balıkesir Altıeylül'de 202 m² arsa mahkemeden satılıktır (çoklu satış)
+Kurum: BALIKESİR SULH HUKUK MAHKEMELERİ SATIŞ MEMURLUĞU
+Bedel: 1.975.650 ₺
+1. ihale: 2027-02-16T10:22:00
+2. ihale: 2027-03-11T10:22:00
+[96/218] Balıkesir | Arsa | 2318105
+Başlık: Balıkesir Kepsut'da 4.178 m² arsa mahkemeden satılıktır
+Kurum: İcra/Satış Birimi
+Bedel: 2.538.824 ₺
+1. ihale: 2026-12-31T10:44:00
+2. ihale: 2027-02-01T10:44:00
+[97/218] Balıkesir | Arsa | 2319317
+Başlık: Balıkesir Susurluk'ta 289 m² arsa icradan satılıktır
+Kurum: SUSURLUK İCRA DAİRESİ
+Bedel: 2.800.000 ₺
+1. ihale: 2027-01-20T11:19:00
+2. ihale: 2027-02-17T11:19:00
+[98/218] Balıkesir | Arsa | 2318288
+Başlık: Balıkesir Edremit'de 453 m² arsa üzerindeki meskenin 1/15 hissesi icradan satılıktır
+Kurum: EDREMİT İCRA DAİRESİ
+Bedel: 446.597 ₺
+1. ihale: 2027-02-16T10:25:00
+2. ihale: 2027-03-23T10:25:00
+[99/218] Edirne | Konut | 2326718
+Başlık: Edirne Merkez Büyükdöllük Köyü'nde 1.543 m² Avlulu Kargir ev ve ahır icradan satılacaktır
+Kurum: EDİRNE İCRA DAİRESİ
+Bedel: 6.000.000 ₺
+1. ihale: 2027-03-12T14:22:00
+2. ihale: 2027-04-12T14:22:00
+[100/218] Edirne | Konut | 2327201
+Başlık: Edirne Keşan Büyükcami Mahallesi'nde 105 m² daire icradan satılacaktır
+Kurum: KEŞAN İCRA DAİRESİ
+Bedel: 3.885.000 ₺
+1. ihale: 2026-12-30T11:37:00
+2. ihale: 2027-01-25T11:37:00
+[101/218] Edirne | Konut | 2316831
+Başlık: Edirne Keşan Büyükcami Mahallesi'nde 123 m² daire icradan satılacaktır
+Kurum: KEŞAN İCRA DAİRESİ
+Bedel: 3.020.000 ₺
+1. ihale: 2027-01-19T10:59:00
+2. ihale: 2027-02-16T10:59:00
+[102/218] Edirne | Konut | 2310043
+Başlık: Edirne Merkez Karaağaç Mahallesi'nde 1.175 m² Avlulu Kargir ev ve arsası mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 9.960.250 ₺
+1. ihale: 2027-01-05T14:52:00
+2. ihale: 2027-02-03T14:52:00
+[103/218] Edirne | Konut | 2308509
+Başlık: Edirne Keşan Küçükdoğanca Köyü'nde 3.595 m² Müştemilatlı ev ve arsası mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KEŞAN SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 6.926.000 ₺
+1. ihale: 2027-01-06T11:31:00
+2. ihale: 2027-02-03T11:31:00
+[104/218] Edirne | Konut | 2309886
+Başlık: Edirne Merkez Dilaverbey Mahallesi'nde 70 m² daire mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 1.650.000 ₺
+1. ihale: 2026-12-16T12:01:00
+2. ihale: 2027-01-13T12:01:00
+[105/218] Edirne | Konut | 2299889
+Başlık: Edirne Keşan İspat Cami Mahallesi'nde 979 m² Avlulu Kargir ev mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KEŞAN SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 21.075.000 ₺
+1. ihale: 2027-01-06T10:59:00
+2. ihale: 2027-02-03T10:59:00
+[106/218] Edirne | Konut | 2300065
+Başlık: Edirne Merkez Babademirtaş Mahallesi'nde 118 m² daire mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.600.000 ₺
+1. ihale: 2027-01-27T11:10:00
+2. ihale: 2027-02-23T11:10:00
+[107/218] Edirne | Konut | 2299818
+Başlık: Edirne Merkez Abdurrahman Mahallesi'nde 122 m² daire icradan satılacaktır
+Kurum: EDİRNE İCRA DAİRESİ
+Bedel: 3.800.000 ₺
+1. ihale: 2027-04-28T15:00:00
+2. ihale: 2027-05-27T15:00:00
+[108/218] Edirne | Konut | 2296103
+Başlık: Edirne Merkez Babademirtaş Mahallesi'nde 75 m² daire mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.600.000 ₺
+1. ihale: 2026-12-16T11:05:00
+2. ihale: 2027-01-13T11:05:00
+[109/218] Edirne | Konut | 2296084
+Başlık: Edirne Lalapaşa Sinanköy Köyü'nde 575 m² Avlulu Kargir ev ve arsası icradan satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi EDİRNE İCRA DAİRESİ
+Bedel: 2.355.000 ₺
+1. ihale: 2026-12-29T10:27:00
+2. ihale: 2027-01-21T10:27:00
+[110/218] Edirne | Konut | 2292177
+Başlık: Edirne Havsa Varoş Mahallesi'nde 112 m² daire icradan satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi EDİRNE İCRA DAİRESİ
+Bedel: 1.400.000 ₺
+1. ihale: 2027-01-12T10:27:00
+2. ihale: 2027-02-04T10:27:00
+[111/218] Kırklareli | Konut | 2317312
+Başlık: Kırklareli Babaeski Büyükmandıra Köyü'nde 1.670 m² Avlulu Kargir ev ve arsası mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 7.854.699 ₺
+1. ihale: 2027-01-12T14:43:00
+2. ihale: 2027-02-11T14:43:00
+[112/218] Kırklareli | Konut | 2314640
+Başlık: Kırklareli Pınarhisar Beylik Mahallesi'nde 95 m² daire icradan satılacaktır
+Kurum: PINARHİSAR İCRA DAİRESİ
+Bedel: 3.000.000 ₺
+1. ihale: 2027-01-04T14:26:00
+2. ihale: 2027-02-04T14:26:00
+[113/218] Kırklareli | Konut | 2313520
+Başlık: Kırklareli Merkez Karakaş Mahallesi'nde daire mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KIRKLARELİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.500.000 ₺
+1. ihale: 2026-12-29T14:11:00
+2. ihale: 2027-01-21T14:11:00
+[114/218] Kırklareli | Konut | 2313718
+Başlık: Kırklareli Babaeski Sinanlı Köyü'nde 455 m² Avlulu Kargir ev ve arsası icradan satılacaktır
+Kurum: BABAESKİ İCRA DAİRESİ
+Bedel: 2.371.085 ₺
+1. ihale: 2027-02-02T10:44:00
+2. ihale: 2027-03-08T10:44:00
+[115/218] Kırklareli | Konut | 2310413
+Başlık: Kırklareli Pehlivanköy Ergene Mahallesi'nde daire mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.250.000 ₺
+1. ihale: 2026-12-23T12:13:00
+2. ihale: 2027-01-26T12:13:00
+[116/218] Kırklareli | Konut | 2309293
+Başlık: Kırklareli Lüleburgaz Gençlik Mahallesi'nde 62 m² daire icradan satılacaktır
+Kurum: LÜLEBURGAZ 2. İCRA DAİRESİ
+Bedel: 2.850.000 ₺
+1. ihale: 2027-01-05T12:09:00
+2. ihale: 2027-01-28T12:09:00
+[117/218] Kırklareli | Konut | 2306226
+Başlık: Kırklareli Merkez Kayalı Köyü'nde 1.311 m² Müştemilatlı ev ve arsası mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KIRKLARELİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 3.926.556 ₺
+1. ihale: 2026-12-21T14:17:00
+2. ihale: 2027-01-13T14:17:00
+[118/218] Kırklareli | Konut | 2306204
+Başlık: Kırklareli Merkez Dolhan Köyü'nde 421 m² Müştemilatlı ev ve arsası mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KIRKLARELİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.087.664 ₺
+1. ihale: 2026-12-28T14:22:00
+2. ihale: 2027-01-20T14:22:00
+[119/218] Kırklareli | Konut | 2303064
+Başlık: Kırklareli Merkez Karakoç Köyü'nde daire mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi KIRKLARELİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.000.000 ₺
+1. ihale: 2026-12-24T10:20:00
+2. ihale: 2027-01-18T10:20:00
+[120/218] Kırklareli | Konut | 2297148
+Başlık: Kırklareli Lüleburgaz Büyükkarıştıran Köyü'nde 101 m² daire icradan satılacaktır
+Kurum: LÜLEBURGAZ 2. İCRA DAİRESİ
+Bedel: 4.500.000 ₺
+1. ihale: 2026-12-18T14:15:00
+2. ihale: 2027-01-18T14:15:00
+[121/218] Kırklareli | Konut | 2293762
+Başlık: Kırklareli Demirköy İğneada Köyü'nde daire icradan satılacaktır
+Kurum: DEMİRKÖY İCRA DAİRESİ
+Bedel: 5.775.000 ₺
+1. ihale: 2026-12-17T10:29:00
+2. ihale: 2027-01-14T10:29:00
+[122/218] Kırklareli | Konut | 2296771
+Başlık: Kırklareli Vize Namık Kemal Mahallesi'nde 50 m² daire icradan satılacaktır
+Kurum: VİZE İCRA DAİRESİ
+Bedel: 1.350.000 ₺
+1. ihale: 2027-01-06T11:46:00
+2. ihale: 2027-02-02T11:46:00
+[123/218] Tekirdağ | Konut | 2329452
+Başlık: Tekirdağ Saray Yeni Mahallesi'nde daire mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi SARAY SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 1.684.655 ₺
+1. ihale: 2027-01-13T14:16:00
+2. ihale: 2027-02-09T14:16:00
+[124/218] Tekirdağ | Konut | 2324620
+Başlık: Tekirdağ Hayrabolu Susuzmüsellim Mahallesi'nde 3.466 m² Avlulu Kargir ev ve arsası mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi HAYRABOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 6.785.000 ₺
+1. ihale: 2027-03-08T13:45:00
+2. ihale: 2027-03-31T13:45:00
+[125/218] Tekirdağ | Konut | 2325088
+Başlık: Tekirdağ Çerkezköy İstasyon Mahallesi'nde 220 m² Dubleks daire icradan satılacaktır
+Kurum: ÇERKEZKÖY İCRA DAİRESİ
+Bedel: 6.300.000 ₺
+1. ihale: 2027-02-18T10:30:00
+2. ihale: 2027-03-18T10:30:00
+[126/218] Tekirdağ | Konut | 2325089
+Başlık: Tekirdağ Çerkezköy İstasyon Mahallesi'nde 153 m² daire icradan satılacaktır
+Kurum: ÇERKEZKÖY İCRA DAİRESİ
+Bedel: 6.426.000 ₺
+1. ihale: 2027-01-27T10:26:00
+2. ihale: 2027-02-23T10:26:00
+[127/218] Tekirdağ | Konut | 2325050
+Başlık: Tekirdağ Çerkezköy İstasyon Mahallesi'nde 176 m² daire icradan satılacaktır (çoklu satış)
+Kurum: ÇERKEZKÖY İCRA DAİRESİ
+Bedel: 5.180.240 ₺
+1. ihale: 2027-02-18T10:20:00
+2. ihale: 2027-03-18T10:20:00
+[128/218] Tekirdağ | Konut | 2325499
+Başlık: Tekirdağ Kapaklı Cumhuriyet Mahallesi'nde 89 m² daire icradan satılacaktır
+Kurum: ÇERKEZKÖY İCRA DAİRESİ
+Bedel: 2.225.000 ₺
+1. ihale: 2027-01-27T10:40:00
+2. ihale: 2027-02-23T10:40:00
+[129/218] Tekirdağ | Konut | 2325116
+Başlık: Tekirdağ Çorlu Reşadiye Mahallesi'nde 100 m² daire mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi ÇORLU SULH HUKUK MAHKEMESİ
+Bedel: 1.850.000 ₺
+1. ihale: 2027-01-06T10:58:00
+2. ihale: 2027-02-04T10:58:00
+[130/218] Tekirdağ | Konut | 2325087
+Başlık: Tekirdağ Çerkezköy Gazi Mustafa Kemalpaşa Mahallesi'nde 200 m² Dubleks daire icradan satılacaktır
+Kurum: ÇERKEZKÖY İCRA DAİRESİ
+Bedel: 4.600.000 ₺
+1. ihale: 2027-02-18T11:30:00
+2. ihale: 2027-03-18T11:30:00
+[131/218] Tekirdağ | Konut | 2321583
+Başlık: Tekirdağ Şarköy Hoşköy Mahallesi'nde 254 m² Avlulu Kargir ev ve ahır mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi ŞARKÖY SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 4.528.000 ₺
+1. ihale: 2027-02-11T11:32:00
+2. ihale: 2027-03-10T11:32:00
+[132/218] Tekirdağ | Konut | 2323646
+Başlık: Tekirdağ Çerkezköy İstasyon Mahallesi'nde 135 m² daire icradan satılacaktır
+Kurum: ÇERKEZKÖY İCRA DAİRESİ
+Bedel: 3.950.000 ₺
+1. ihale: 2027-01-26T10:50:00
+2. ihale: 2027-02-23T10:50:00
+[133/218] Tekirdağ | Konut | 2323229
+Başlık: Tekirdağ Çorlu Şeyhsinan Mahallesi'nde 80 m² daire icradan satılacaktır
+Kurum: ÇORLU İCRA DAİRESİ
+Bedel: 2.900.000 ₺
+1. ihale: 2027-01-20T14:26:00
+2. ihale: 2027-02-19T14:26:00
+[134/218] Tekirdağ | Konut | 2323156
+Başlık: Tekirdağ Çorlu Kazımiye Mahallesi'nde 124 m² daire icradan satılacaktır
+Kurum: ÇORLU İCRA DAİRESİ
+Bedel: 3.628.289 ₺
+1. ihale: 2027-02-11T11:45:00
+2. ihale: 2027-03-11T11:45:00
+[135/218] Çanakkale | Konut | 2329924
+Başlık: Çanakkale Çan Kumarlar Köyü'nde 11.800 m² Kargir ev ve arsası icradan satılacaktır
+Kurum: ÇAN İCRA DAİRESİ
+Bedel: 4.622.276 ₺
+1. ihale: 2027-02-02T10:37:00
+2. ihale: 2027-02-25T10:37:00
+[136/218] Çanakkale | Konut | 2326954
+Başlık: Çanakkale Biga Selvi Köyü'nde 1.010 m² Avlulu Kargir ev ve ahır mahkemeden satılacaktır
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 2.423.130 ₺
+1. ihale: 2027-03-08T13:33:00
+2. ihale: 2027-04-05T13:33:00
+[137/218] Çanakkale | Konut | 2328053
+Başlık: Çanakkale Merkez Barbaros Mahallesi'nde 110 m² daire mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi ÇANAKKALE SULH HUKUK MAHKEMESİ
+Bedel: 5.830.000 ₺
+1. ihale: 2027-02-15T14:57:00
+2. ihale: 2027-03-15T14:57:00
+[138/218] Çanakkale | Konut | 2327105
+Başlık: Çanakkale Merkez Kepez Köyü'nde 127 m² daire icradan satılacaktır
+Kurum: ÇANAKKALE İCRA DAİRESİ
+Bedel: 7.112.000 ₺
+1. ihale: 2027-01-26T14:45:00
+2. ihale: 2027-02-18T14:45:00
+[139/218] Çanakkale | Konut | 2326315
+Başlık: Çanakkale Biga Kanibey Köyü'nde 1.904 m² Avlulu Kargir ev ve ahır mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 10.521.015 ₺
+1. ihale: 2027-03-09T10:11:00
+2. ihale: 2027-04-06T10:11:00
+[140/218] Çanakkale | Konut | 2327211
+Başlık: Çanakkale Ezine Camikebir Mahallesi'nde 147 m² Avlulu Kargir ev icradan satılacaktır
+Kurum: EZİNE İCRA DAİRESİ
+Bedel: 6.800.000 ₺
+1. ihale: 2027-02-08T14:47:00
+2. ihale: 2027-03-10T14:47:00
+[141/218] Çanakkale | Konut | 2326953
+Başlık: Çanakkale Biga Hacı Hüseyin Yaylası Köyü'nde 6.850 m² Avlulu Kargir ev ve ahır mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 20.972.474 ₺
+1. ihale: 2027-02-01T13:31:00
+2. ihale: 2027-02-24T13:31:00
+[142/218] Çanakkale | Konut | 2326218
+Başlık: Çanakkale Ayvacık Mıhlı Mahallesi'nde 112 m² Dubleks daire icradan satılacaktır
+Kurum: AYVACIK İCRA DAİRESİ
+Bedel: 12.500.000 ₺
+1. ihale: 2027-01-28T10:09:00
+2. ihale: 2027-02-25T10:09:00
+[143/218] Çanakkale | Konut | 2325466
+Başlık: Çanakkale Biga Esentepe Mahallesi'nde 105 m² daire icradan satılacaktır (çoklu satış)
+Kurum: BİGA İCRA DAİRESİ
+Bedel: 4.000.000 ₺
+1. ihale: 2027-01-25T14:20:00
+2. ihale: 2027-02-01T14:20:00
+[144/218] Çanakkale | Konut | 2326280
+Başlık: Çanakkale Biga Çeşmealtı Köyü'nde 299 m² Kargir ev ve arsası mahkemeden satılacaktır
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 3.350.000 ₺
+1. ihale: 2027-01-26T13:55:00
+2. ihale: 2027-02-02T13:55:00
+[145/218] Çanakkale | Konut | 2325490
+Başlık: Çanakkale Merkez Salihler Köyü'nde 483 m² Kargir ev ve Ahır icradan satılacaktır
+Kurum: ÇANAKKALE İCRA DAİRESİ
+Bedel: 2.425.000 ₺
+1. ihale: 2027-01-14T13:54:00
+2. ihale: 2027-02-09T13:54:00
+[146/218] Çanakkale | Konut | 2318381
+Başlık: Çanakkale Biga İdriskoru Köyü'nde 5.600 m² Avlulu Kargir ev ve ahır mahkemeden satılacaktır
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 21.560.000 ₺
+1. ihale: 2027-02-22T13:33:00
+2. ihale: 2027-03-25T13:33:00
+[147/218] Balıkesir | Konut | 2329097
+Başlık: Balıkesir Sındırgı'da 341 m² ahçeli ahşap ev icradan satılıktır
+Kurum: SINDIRGI İCRA DAİRESİ
+Bedel: 2.134.452 ₺
+1. ihale: 2027-01-19T13:57:00
+2. ihale: 2027-02-16T13:57:00
+[148/218] Balıkesir | Konut | 2327991
+Başlık: Balıkesir Bigadiç'de 417 m² arsa üzerindeki tek katlı ev ve bina icradan satılıktır
+Kurum: BİGADİÇ İCRA DAİRESİ
+Bedel: 2.542.533 ₺
+1. ihale: 2027-01-11T14:38:00
+2. ihale: 2027-02-11T14:38:00
+[149/218] Balıkesir | Konut | 2326900
+Başlık: Balıkesir Gönen'de 251 m² dubleks daire icradan satılıktır
+Kurum: GÖNEN(BALIKESİR) İCRA DAİRESİ
+Bedel: 7.404.500 ₺
+1. ihale: 2027-03-16T11:40:00
+2. ihale: 2027-04-21T11:40:00
+[150/218] Balıkesir | Konut | 2326919
+Başlık: Balıkesir Burhaniye'de 93 m² daire mahkemeden satılıktır
+Kurum: İcra/Satış Birimi
+Bedel: 8.000.000 ₺
+1. ihale: 2027-01-27T10:32:00
+2. ihale: 2027-02-24T10:32:00
+[151/218] Balıkesir | Konut | 2324699
+Başlık: Balıkesir Edremit'de 74 m² dubleks mesken mahkemeden satılıktır
+Kurum: İlan Bilgileri İlan Sahibi EDREMİT SULH HUKUK MAHKEMESİ
+Bedel: 8.190.000 ₺
+1. ihale: 2027-03-26T10:15:00
+2. ihale: 2027-04-19T10:15:00
+[152/218] Balıkesir | Konut | 2324894
+Başlık: Balıkesir Altıeylül'de 310 m² avlulu kargir ev ve ahır mahkemeden satılıktır
+Kurum: BALIKESİR SULH HUKUK MAHKEMELERİ SATIŞ MEMURLUĞU
+Bedel: 2.234.654 ₺
+1. ihale: 2027-01-18T13:33:00
+2. ihale: 2027-02-10T13:33:00
+[153/218] Balıkesir | Konut | 2324732
+Başlık: Balıkesir Edremit'de 80 m² daire icradan satılıktır (çoklu satış)
+Kurum: EDREMİT İCRA DAİRESİ
+Bedel: 4.250.000 ₺
+1. ihale: 2027-02-16T13:45:00
+2. ihale: 2027-03-16T13:45:00
+[154/218] Balıkesir | Konut | 2321148
+Başlık: Balıkesir Erdek'de 81 m² daire icradan satılıktır
+Kurum: ERDEK İCRA DAİRESİ
+Bedel: 3.400.000 ₺
+1. ihale: 2027-01-20T11:40:00
+2. ihale: 2027-02-15T11:40:00
+[155/218] Balıkesir | Konut | 2321924
+Başlık: Balıkesir Suslurluk'ta 183 m² daire mahkemeden satılıktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi SUSURLUK SULH HUKUK MAHKEMESİ
+Bedel: 8.673.180 ₺
+1. ihale: 2027-01-20T12:20:00
+2. ihale: 2027-02-18T12:20:00
+[156/218] Balıkesir | Konut | 2322598
+Başlık: Balıkesir Edremit'de 164 m² dubleks mesken icradan satılıktır
+Kurum: EDREMİT İCRA DAİRESİ
+Bedel: 11.181.000 ₺
+1. ihale: 2027-02-11T11:25:00
+2. ihale: 2027-03-11T11:25:00
+[157/218] Balıkesir | Konut | 2322299
+Başlık: Balıkesir Marmara'da 232 m² dubleks daire icradan satılıktır (çoklu satış)
+Kurum: MARMARA İCRA DAİRESİ
+Bedel: 6.806.269 ₺
+1. ihale: 2027-01-14T10:38:00
+2. ihale: 2027-02-15T10:38:00
+[158/218] Balıkesir | Konut | 2320484
+Başlık: Balıkesir Gönen'de 221 m² dubleks daire icradan satılıktır
+Kurum: GÖNEN(BALIKESİR) İCRA DAİRESİ
+Bedel: 5.530.000 ₺
+1. ihale: 2027-03-09T10:42:00
+2. ihale: 2027-04-09T10:42:00
+[159/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2328673
+Başlık: Edirne Keşan Yenice Çiftlik Köyü'nde 5.596 m² tarlanın 1/4 hissesi icradan satılacaktır
+Kurum: KEŞAN İCRA DAİRESİ
+Bedel: 2.330.000 ₺
+1. ihale: 2027-02-23T10:12:00
+2. ihale: 2027-03-30T10:12:00
+[160/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2328664
+Başlık: Edirne Keşan Yenice Çiftlik Köyü'nde 238.290 m² tarlanın 1/4 hissesi icradan satılacaktır
+Kurum: KEŞAN İCRA DAİRESİ
+Bedel: 10.425.000 ₺
+1. ihale: 2027-02-23T13:36:00
+2. ihale: 2027-03-30T13:36:00
+[161/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2326719
+Başlık: Edirne Merkez Büyükdöllük Köyü'nde 5.200 m² tarla icradan satılacaktır
+Kurum: EDİRNE İCRA DAİRESİ
+Bedel: 3.640.000 ₺
+1. ihale: 2027-03-09T14:55:00
+2. ihale: 2027-04-09T14:55:00
+[162/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2321010
+Başlık: Edirne Havsa Azatlı Köyü'nde 18.400 m² tarla mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 5.520.000 ₺
+1. ihale: 2027-01-13T10:33:00
+2. ihale: 2027-02-11T10:33:00
+[163/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2321009
+Başlık: Edirne Havsa Azatlı Köyü'nde 9.600 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.400.000 ₺
+1. ihale: 2027-01-13T11:35:00
+2. ihale: 2027-02-11T11:35:00
+[164/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2318120
+Başlık: Edirne Keşan Büyükcami Mahallesi'nde 29.821 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi KEŞAN SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 8.945.000 ₺
+1. ihale: 2027-01-13T11:29:00
+2. ihale: 2027-02-10T11:29:00
+[165/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2316937
+Başlık: Edirne İpsala Bozkurt Mahallesi'nde 10.201 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi İPSALA SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 7.140.700 ₺
+1. ihale: 2027-01-13T11:24:00
+2. ihale: 2027-02-10T11:24:00
+[166/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2316895
+Başlık: Edirne İpsala Aliçopehlivan Köyü'nde 20.914 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi İPSALA SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.826.380 ₺
+1. ihale: 2027-01-08T11:33:00
+2. ihale: 2027-02-05T11:33:00
+[167/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2314894
+Başlık: Edirne Uzunköprü Kırcasalih Köyü'nde 23.816 m² tarla mahkemeden satılacaktır
+Kurum: İcra/Satış Birimi
+Bedel: 2.920.818 ₺
+1. ihale: 2027-01-26T10:55:00
+2. ihale: 2027-02-24T10:55:00
+[168/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2314383
+Başlık: Edirne Uzunköprü Şehsuvarbey Mahallesi'nde 18.952 m² tarla mahkemeden satılacaktır
+Kurum: İcra/Satış Birimi
+Bedel: 4.264.009 ₺
+1. ihale: 2027-01-26T11:22:00
+2. ihale: 2027-02-18T11:22:00
+[169/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2312583
+Başlık: Edirne Havsa Cumhuriyet Mahallesi'nde 14.022 m² tarla mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.804.514 ₺
+1. ihale: 2027-01-26T11:01:00
+2. ihale: 2027-02-23T11:01:00
+[170/218] Edirne | Tarla, Tarım Arazisi, Bağ Bahçe | 2312243
+Başlık: Edirne Meriç Küpdere Köyü'nde 49.595 m² tarla mahkemeden satılacaktır
+Kurum: İcra/Satış Birimi
+Bedel: 6.967.611 ₺
+1. ihale: 2027-01-26T13:38:00
+2. ihale: 2027-02-23T13:38:00
+[171/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2326753
+Başlık: Kırklareli Babaeski Büyükmandıra Köyü'nde 29.508 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 11.803.404 ₺
+1. ihale: 2027-01-20T13:48:00
+2. ihale: 2027-02-16T13:48:00
+[172/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2326758
+Başlık: Kırklareli Babaeski Düğüncülü Köyü'nde 35.279 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 10.583.700 ₺
+1. ihale: 2027-03-23T12:30:00
+2. ihale: 2027-04-20T12:30:00
+[173/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2326755
+Başlık: Kırklareli Babaeski Demirkapı Mahallesi'nde 92.200 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 27.660.000 ₺
+1. ihale: 2027-01-20T14:01:00
+2. ihale: 2027-02-17T14:01:00
+[174/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2326751
+Başlık: Kırklareli Babaeski Düğüncülü Köyü'nde 1.545 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 463.659 ₺
+1. ihale: 2027-03-23T10:30:00
+2. ihale: 2027-04-20T10:30:00
+[175/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2326750
+Başlık: Kırklareli Babaeski Büyükmandıra Köyü'nde 5.048 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.019.400 ₺
+1. ihale: 2027-01-20T11:28:00
+2. ihale: 2027-02-16T11:28:00
+[176/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2327634
+Başlık: Kırklareli Vize Küçükyayla Köyü'nde 6.781 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi VİZE SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.109.852 ₺
+1. ihale: 2027-01-19T13:58:00
+2. ihale: 2027-02-16T13:58:00
+[177/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2324832
+Başlık: Kırklareli Lüleburgaz Emirali Köyü'nde 11.100 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi LÜLEBURGAZ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.220.000 ₺
+1. ihale: 2027-01-06T14:04:00
+2. ihale: 2027-01-29T14:04:00
+[178/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2320013
+Başlık: Kırklareli Pehlivanköy Yeşilova Köyü'nde 25.200 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 6.451.200 ₺
+1. ihale: 2027-01-20T10:44:00
+2. ihale: 2027-02-16T10:44:00
+[179/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2318647
+Başlık: Kırklareli Pehlivanköy Kuştepe Mahallesi'nde 3.000 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi BABAESKİ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 1.200.000 ₺
+1. ihale: 2027-03-17T13:45:00
+2. ihale: 2027-04-21T13:45:00
+[180/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2318015
+Başlık: Kırklareli Vize Hasbuğa Köyü'nde 11.149 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi VİZE SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.604.500 ₺
+1. ihale: 2026-12-23T10:44:00
+2. ihale: 2027-01-15T10:44:00
+[181/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2322170
+Başlık: Kırklareli Vize Sergen Köyü'nde 8.087 m² tarla icadan satılacaktır (çoklu satış)
+Kurum: VİZE İCRA DAİRESİ
+Bedel: 1.648.884 ₺
+1. ihale: 2027-01-15T10:06:00
+2. ihale: 2027-02-19T10:06:00
+[182/218] Kırklareli | Tarla, Tarım Arazisi, Bağ Bahçe | 2320011
+Başlık: Kırklareli Vize Sofular Köyü'nde 4.519 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi VİZE SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.055.196 ₺
+1. ihale: 2026-12-24T10:07:00
+2. ihale: 2027-01-18T10:07:00
+[183/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2328314
+Başlık: Tekirdağ Saray Karabürçek Mahallesi'nde 22.700 m² tarla icradan satılacaktır
+Kurum: SARAY (TEKİRDAĞ) İCRA DAİRESİ
+Bedel: 6.820.185 ₺
+1. ihale: 2027-02-18T11:35:00
+2. ihale: 2027-03-16T11:35:00
+[184/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2327549
+Başlık: Tekirdağ Hayrabolu Çerkezmüsellim Mahallesi'nde 20.700 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi HAYRABOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.484.000 ₺
+1. ihale: 2027-01-29T10:11:00
+2. ihale: 2027-02-22T10:11:00
+[185/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2324755
+Başlık: Tekirdağ Süleymanpaşa Yukarıkılıçlı Mahallesi'nde 862 m² Bağ mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 345.196 ₺
+1. ihale: 2027-02-16T10:44:00
+2. ihale: 2027-02-23T10:44:00
+[186/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2324736
+Başlık: Tekirdağ Hayrabolu Susuzmüsellim Mahallesi'nde 18.650 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi HAYRABOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 3.170.500 ₺
+1. ihale: 2027-03-09T12:19:00
+2. ihale: 2027-04-01T12:19:00
+[187/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2321584
+Başlık: Tekirdağ Şarköy Güzelköy Mahallesi'nde 2.434 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi ŞARKÖY SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 466.577 ₺
+1. ihale: 2027-04-27T10:03:00
+2. ihale: 2027-05-25T10:03:00
+[188/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2321921
+Başlık: Tekirdağ Hayrabolu Kadriye Mahallesi'nde 11.488 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi HAYRABOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.327.600 ₺
+1. ihale: 2027-01-11T14:41:00
+2. ihale: 2027-02-03T14:41:00
+[189/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2321477
+Başlık: Tekirdağ Saray Pazarcık Mahallesi'nde 1.739 m² tarla icradan satılacaktır
+Kurum: SARAY (TEKİRDAĞ) İCRA DAİRESİ
+Bedel: 1.739.932 ₺
+1. ihale: 2027-03-17T14:00:00
+2. ihale: 2027-04-19T14:00:00
+[190/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2320418
+Başlık: Tekirdağ Şarköy Çengelli Mahallesi'nde 16.327 m² tarla icradan satılacaktır
+Kurum: ŞARKÖY İCRA DAİRESİ
+Bedel: 3.265.530 ₺
+1. ihale: 2027-02-04T10:25:00
+2. ihale: 2027-03-09T10:25:00
+[191/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2320015
+Başlık: Tekirdağ Şarköy Gaziköy Mahallesi'nde 5.220 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi ŞARKÖY SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 2.158.002 ₺
+1. ihale: 2027-02-04T13:32:00
+2. ihale: 2027-03-09T13:32:00
+[192/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2320000
+Başlık: Tekirdağ Çerkezköy Veliköy Mahallesi'nde 1.683 m² Bahçe mahkemeden satılacaktır
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 4.334.806 ₺
+1. ihale: 2026-12-30T11:26:00
+2. ihale: 2027-01-22T11:26:00
+[193/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2317448
+Başlık: Tekirdağ Süleymanpaşa Yağcı Mahallesi'nde 22.800 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 10.260.000 ₺
+1. ihale: 2027-01-19T10:58:00
+2. ihale: 2027-02-16T10:58:00
+[194/218] Tekirdağ | Tarla, Tarım Arazisi, Bağ Bahçe | 2314187
+Başlık: Tekirdağ Malkara Ahievren Mahallesi'nde 4.663 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi MALKARA SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 11.658.300 ₺
+1. ihale: 2027-03-18T10:40:00
+2. ihale: 2027-04-19T10:40:00
+[195/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2328609
+Başlık: Çanakkale Bayramiç Söğütgediği Köyü'nde 8.000 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi BAYRAMİÇ SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 1.600.000 ₺
+1. ihale: 2027-02-01T13:34:00
+2. ihale: 2027-02-25T13:34:00
+[196/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2329152
+Başlık: Çanakkale Bayramiç Serhat Köyü'nde 11.300 m² tarla icradan satılacaktır
+Kurum: BAYRAMİÇ İCRA DAİRESİ
+Bedel: 3.164.000 ₺
+1. ihale: 2027-01-20T11:59:00
+2. ihale: 2027-02-17T11:59:00
+[197/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2326215
+Başlık: Çanakkale Gelibolu Karainebeyli Köyü'nde 10.732 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi GELİBOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 3.219.849 ₺
+1. ihale: 2027-04-02T10:00:00
+2. ihale: 2027-04-30T10:00:00
+[198/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2326248
+Başlık: Çanakkale Biga Kanibey Köyü'nde 1.930 m² tarla mahkemeden satılacaktır
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 1.351.525 ₺
+1. ihale: 2027-03-09T13:45:00
+2. ihale: 2027-04-06T13:45:00
+[199/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2329224
+Başlık: Çanakkale Biga Hacıpehlivan Köyü'nde 11.846 m² tarla mahkemeden satılacaktır
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 2.606.267 ₺
+1. ihale: 2027-01-26T11:40:00
+2. ihale: 2027-02-02T11:40:00
+[200/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2327756
+Başlık: Çanakkale Ayvacık Balabanlı Köyü'nde 7.900 m² Zeytinlik icradan satılacaktır
+Kurum: AYVACIK İCRA DAİRESİ
+Bedel: 5.925.420 ₺
+1. ihale: 2026-12-30T10:47:00
+2. ihale: 2027-02-01T10:47:00
+[201/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2326303
+Başlık: Çanakkale Biga Sığırcık Köyü'nde 9.366 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: SULH HUKUK SATIŞ MEMURLUĞU
+Bedel: 2.341.592 ₺
+1. ihale: 2027-01-27T13:50:00
+2. ihale: 2027-02-03T13:50:00
+[202/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2324906
+Başlık: Çanakkale Ayvacık Gülpınar Köyü'nde 26.984 m² Zeytinlik mahkemeden satılacaktır
+Kurum: 14/12/2026 İlan Bilgileri İlan Sahibi AYVACIK SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 22.262.435 ₺
+1. ihale: 2027-02-16T10:23:00
+2. ihale: 2027-03-18T10:23:00
+[203/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2325462
+Başlık: Çanakkale Merkez Sarıbeyli Köyü'nde 1.748 m² tarla mahkemeden satılacaktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi ÇANAKKALE SULH HUKUK MAHKEMESİ
+Bedel: 1.923.185 ₺
+1. ihale: 2026-12-31T10:49:00
+2. ihale: 2027-01-25T10:49:00
+[204/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2323942
+Başlık: Çanakkale Biga Arabakonağı Köyü'nde 5.274 m² tarla icradan satılacaktır (çoklu satış)
+Kurum: BİGA İCRA DAİRESİ
+Bedel: 1.693.698 ₺
+1. ihale: 2027-02-08T14:29:00
+2. ihale: 2027-03-08T14:29:00
+[205/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2323941
+Başlık: Çanakkale Gelibolu Bolayır Köyü'nde 9.151 m² tarla icradan satılacaktır
+Kurum: GELİBOLU İCRA DAİRESİ
+Bedel: 1.921.907 ₺
+1. ihale: 2027-01-27T10:27:00
+2. ihale: 2027-02-23T10:27:00
+[206/218] Çanakkale | Tarla, Tarım Arazisi, Bağ Bahçe | 2321912
+Başlık: Çanakkale Yenice Davutköy Köyü'nde 21.250 m² tarla mahkemeden satılacaktır
+Kurum: İlan Bilgileri İlan Sahibi YENİCE (ÇANAKKALE) SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 6.375.000 ₺
+1. ihale: 2027-01-19T10:53:00
+2. ihale: 2027-02-16T10:53:00
+[207/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2328613
+Başlık: Balıkesir Bandırma'da 2.318 m² Zeytinlik icradan satılıktır (çoklu satış)
+Kurum: BANDIRMA 3. İCRA DAİRESİ
+Bedel: 9.274.360 ₺
+1. ihale: 2027-02-03T13:50:00
+2. ihale: 2027-03-10T13:50:00
+[208/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2329910
+Başlık: Balıkesir Sındırgı'da 8.295 m² tarla mahkemeden satılıktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi SINDIRGI SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU
+Bedel: 1.327.224 ₺
+1. ihale: 2027-01-20T12:13:00
+2. ihale: 2027-02-19T12:13:00
+[209/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2329410
+Başlık: Balıkesir Gönen'de 15.574 m² tarla mahkemeden satılıktır
+Kurum: İlan Bilgileri İlan Sahibi GÖNEN SULH HUKUK MAHKEMESİ
+Bedel: 4.672.416 ₺
+1. ihale: 2027-01-14T12:26:00
+2. ihale: 2027-02-11T12:26:00
+[210/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2329153
+Başlık: Balıkesir Gönen'de 8.717 m² tarım arazisi icradan satılıktır
+Kurum: GÖNEN(BALIKESİR) İCRA DAİRESİ
+Bedel: 1.307.587 ₺
+1. ihale: 2027-03-09T10:42:00
+2. ihale: 2027-04-09T10:42:00
+[211/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2325467
+Başlık: Balıkesir Burhaniye'de 17.684 m² zeytinlik mahkemeden satılıktır (çoklu satış)
+Kurum: İcra/Satış Birimi
+Bedel: 7.200.000 ₺
+1. ihale: 2027-02-08T13:46:00
+2. ihale: 2027-03-08T13:46:00
+[212/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2324705
+Başlık: Balıkesir Havran'da 5077 m² incirlik ve zeytinlik mahkemeden satılıktır
+Kurum: İlan Bilgileri İlan Sahibi EDREMİT SULH HUKUK MAHKEMESİ
+Bedel: 12.692.500 ₺
+1. ihale: 2027-03-29T13:35:00
+2. ihale: 2027-04-23T13:35:00
+[213/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2324688
+Başlık: Balıkesir Karesi'de 4.458 m² tarım arazisi mahkemeden satılıktır
+Kurum: BALIKESİR SULH HUKUK MAHKEMELERİ SATIŞ MEMURLUĞU
+Bedel: 1.560.461 ₺
+1. ihale: 2027-01-21T10:54:00
+2. ihale: 2027-02-16T10:54:00
+[214/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2324692
+Başlık: Balıkesir Karesi'de 10.558 m² tarla mahkemeden satılıktır (çoklu satış)
+Kurum: BALIKESİR SULH HUKUK MAHKEMELERİ SATIŞ MEMURLUĞU
+Bedel: 1.180.040 ₺
+1. ihale: 2027-03-16T10:17:00
+2. ihale: 2027-04-13T10:17:00
+[215/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2324689
+Başlık: Balıkesir Manyas'ta 7.860 m² tarla mahkemeden satılıktır
+Kurum: İlan Bilgileri İlan Sahibi MANYAS SULH HUKUK MAHKEMESİ
+Bedel: 2.672.400 ₺
+1. ihale: 2027-02-16T11:26:00
+2. ihale: 2027-03-16T11:26:00
+[216/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2323590
+Başlık: Düzeltme ilanı ( ILN02611567 İhale )
+Kurum: BİGADİÇ İCRA DAİRESİ
+Bedel: 5.228.180 ₺
+1. ihale: 2027-01-04T14:36:00
+2. ihale: None
+[217/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2321933
+Başlık: Balıkesir Gönen'de 19.600 m² tarla mahkemeden satılıktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi GÖNEN SULH HUKUK MAHKEMESİ
+Bedel: 8.820.000 ₺
+1. ihale: 2027-02-17T10:43:00
+2. ihale: 2027-03-15T10:43:00
+[218/218] Balıkesir | Tarla, Tarım Arazisi, Bağ Bahçe | 2321935
+Başlık: Balıkesir Gönen'de 7.750 m² tarla mahkemeden satılıktır (çoklu satış)
+Kurum: İlan Bilgileri İlan Sahibi GÖNEN SULH HUKUK MAHKEMESİ
+Bedel: 1.743.898 ₺
+1. ihale: 2027-01-20T10:43:00
+2. ihale: 2027-02-15T10:43:00
+DEGISMEDI: 2306601
+EKLENDI: 2327993
+DEGISMEDI: 2290494
+DEGISMEDI: 2267587
+DEGISMEDI: 2271383
+DEGISMEDI: 2288362
+DEGISMEDI: 2265119
+EKLENDI: 2328560
+DEGISMEDI: 2321937
+DEGISMEDI: 2322058
+DEGISMEDI: 2284151
+DEGISMEDI: 2323648
+DEGISMEDI: 2310116
+DEGISMEDI: 2275208
+DEGISMEDI: 2275384
+DEGISMEDI: 2326338
+DEGISMEDI: 2300068
+DEGISMEDI: 2283264
+DEGISMEDI: 2283269
+EKLENDI: 2328552
+DEGISMEDI: 2324730
+DEGISMEDI: 2303195
+DEGISMEDI: 2303095
+DEGISMEDI: 2301213
+DEGISMEDI: 2299311
+DEGISMEDI: 2297397
+DEGISMEDI: 2293965
+DEGISMEDI: 2288977
+DEGISMEDI: 2285172
+DEGISMEDI: 2278220
+DEGISMEDI: 2273703
+DEGISMEDI: 2302318
+DEGISMEDI: 2296373
+DEGISMEDI: 2325500
+DEGISMEDI: 2292654
+DEGISMEDI: 2292599
+DEGISMEDI: 2283811
+DEGISMEDI: 2322600
+DEGISMEDI: 2309530
+DEGISMEDI: 2290747
+DEGISMEDI: 2282001
+DEGISMEDI: 2318467
+DEGISMEDI: 2316875
+DEGISMEDI: 2314414
+DEGISMEDI: 2311347
+DEGISMEDI: 2309119
+DEGISMEDI: 2296423
+DEGISMEDI: 2275514
+DEGISMEDI: 2231316
+DEGISMEDI: 2187369
+DEGISMEDI: 2326151
+DEGISMEDI: 2314877
+DEGISMEDI: 2312626
+DEGISMEDI: 2312623
+DEGISMEDI: 2306213
+DEGISMEDI: 2304613
+DEGISMEDI: 2297149
+DEGISMEDI: hale sonrası işlemler için dairemiz ile birebir iletişime geçilmesi, hak kaybına uğramamak içinkurumsal olmayan telefon ve mesajlara itibar edilmemesi hususu ihtar ve ilan olunur.
+DEGISMEDI: 2292520
+DEGISMEDI: 2286086
+DEGISMEDI: 2277040
+EKLENDI: 2275503
+DEGISMEDI: 2325418
+DEGISMEDI: 2324766
+DEGISMEDI: 2324744
+DEGISMEDI: 2319842
+DEGISMEDI: 2316733
+DEGISMEDI: 2314926
+DEGISMEDI: 2311776
+DEGISMEDI: 2311176
+DEGISMEDI: 2308388
+DEGISMEDI: 2304609
+DEGISMEDI: 2302133
+DEGISMEDI: 2288638
+EKLENDI: 2328608
+DEGISMEDI: 2327494
+DEGISMEDI: 2326281
+DEGISMEDI: 2321030
+DEGISMEDI: 2321024
+DEGISMEDI: 2316521
+DEGISMEDI: 2312751
+DEGISMEDI: 2312564
+DEGISMEDI: 2311283
+DEGISMEDI: 2309607
+DEGISMEDI: 2307117
+DEGISMEDI: 2303105
+EKLENDI: 2327804
+EKLENDI: 2327473
+EKLENDI: 2326079
+DEGISMEDI: 2324883
+DEGISMEDI: 2324670
+DEGISMEDI: 2321411
+DEGISMEDI: 2321177
+DEGISMEDI: 2321175
+DEGISMEDI: 2317793
+DEGISMEDI: 2318105
+DEGISMEDI: 2319317
+GUNCELLENDI: 2318288
+DEGISMEDI: 2326718
+DEGISMEDI: 2327201
+DEGISMEDI: 2316831
+DEGISMEDI: 2310043
+DEGISMEDI: 2308509
+DEGISMEDI: 2309886
+DEGISMEDI: 2299889
+DEGISMEDI: 2300065
+DEGISMEDI: 2299818
+DEGISMEDI: 2296103
+DEGISMEDI: 2296084
+DEGISMEDI: 2292177
+DEGISMEDI: 2317312
+DEGISMEDI: 2314640
+DEGISMEDI: 2313520
+DEGISMEDI: 2313718
+DEGISMEDI: 2310413
+DEGISMEDI: 2309293
+DEGISMEDI: 2306226
+DEGISMEDI: 2306204
+DEGISMEDI: 2303064
+DEGISMEDI: 2297148
+DEGISMEDI: 2293762
+EKLENDI: 2296771
+EKLENDI: 2329452
+DEGISMEDI: 2324620
+DEGISMEDI: 2325088
+DEGISMEDI: 2325089
+DEGISMEDI: 2325050
+DEGISMEDI: 2325499
+DEGISMEDI: 2325116
+DEGISMEDI: 2325087
+DEGISMEDI: 2321583
+DEGISMEDI: 2323646
+DEGISMEDI: 2323229
+DEGISMEDI: 2323156
+EKLENDI: 2329924
+EKLENDI: 2326954
+EKLENDI: 2328053
+DEGISMEDI: 2327105
+DEGISMEDI: 2326315
+DEGISMEDI: 2327211
+DEGISMEDI: 2326953
+DEGISMEDI: 2326218
+DEGISMEDI: 2325466
+DEGISMEDI: 2326280
+DEGISMEDI: 2325490
+DEGISMEDI: 2318381
+EKLENDI: 2329097
+EKLENDI: 2327991
+DEGISMEDI: 2326900
+DEGISMEDI: 2326919
+DEGISMEDI: 2324699
+DEGISMEDI: 2324894
+DEGISMEDI: 2324732
+DEGISMEDI: 2321148
+DEGISMEDI: 2321924
+DEGISMEDI: 2322598
+DEGISMEDI: 2322299
+DEGISMEDI: 2320484
+EKLENDI: 2328673
+EKLENDI: 2328664
+DEGISMEDI: 2326719
+DEGISMEDI: 2321010
+DEGISMEDI: 2321009
+DEGISMEDI: 2318120
+DEGISMEDI: 2316937
+DEGISMEDI: 2316895
+DEGISMEDI: 2314894
+DEGISMEDI: 2314383
+DEGISMEDI: 2312583
+DEGISMEDI: 2312243
+EKLENDI: 2326753
+EKLENDI: 2326758
+EKLENDI: 2326755
+EKLENDI: 2326751
+EKLENDI: 2326750
+EKLENDI: 2327634
+DEGISMEDI: 2324832
+DEGISMEDI: 2320013
+DEGISMEDI: 2318647
+DEGISMEDI: 2318015
+DEGISMEDI: 2322170
+DEGISMEDI: 2320011
+EKLENDI: 2328314
+EKLENDI: 2327549
+GUNCELLENDI: 2324755
+DEGISMEDI: 2324736
+GUNCELLENDI: 2321584
+DEGISMEDI: 2321921
+DEGISMEDI: 2321477
+DEGISMEDI: 2320418
+DEGISMEDI: 2320015
+DEGISMEDI: 2320000
+DEGISMEDI: 2317448
+DEGISMEDI: 2314187
+EKLENDI: 2328609
+EKLENDI: 2329152
+EKLENDI: 2326215
+EKLENDI: 2326248
+EKLENDI: 2329224
+DEGISMEDI: 2327756
+DEGISMEDI: 2326303
+DEGISMEDI: 2324906
+DEGISMEDI: 2325462
+DEGISMEDI: 2323942
+DEGISMEDI: 2323941
+DEGISMEDI: 2321912
+EKLENDI: 2328613
+EKLENDI: 2329910
+EKLENDI: 2329410
+EKLENDI: 2329153
+DEGISMEDI: 2325467
+DEGISMEDI: 2324705
+DEGISMEDI: 2324688
+DEGISMEDI: 2324692
+DEGISMEDI: 2324689
+DEGISMEDI: 2323590
+DEGISMEDI: 2321933
+DEGISMEDI: 2321935
+========================================================================
+GÜNCELLEME SONUCU
+========================================================================
+Liste ilanı: 218
+Detayı okunan: 218
+Liste hatası: 0
+Detay hatası: 0
+Eklenen: 34
+Güncellenen: 3
+Değişmeyen: 181
+Rapor: /home/runner/work/trakya-ihale-takip/trakya-ihale-takip/test_outputs/ilan_gov_tum_kategoriler_rapor.json
+
+ilan.gov.tr sonucu: Başarılı
+ilan.gov.tr süresi: 2901.5 saniye
+ilan.gov.tr eklenen: 34
+ilan.gov.tr güncellenen: 3
+ilan.gov.tr değişmeyen: 181
+
+========================================================================
+GİB GÜNCELLEMESİ
+========================================================================
+Başlangıç: 19.12.2026 03:51:02
+Dosya: /home/runner/work/trakya-ihale-takip/trakya-ihale-takip/sources/gib_update.py
+========================================================================
+GİB HIZLI LİSTE GÜNCELLEMESİ
+========================================================================
+Detay sayfaları açılmayacak.
+Sıra: İl → 1./2. İhale → Ara
+Pazarlık, Menkul ve Gemi alınmayacak.
+========================================================================
+EDİRNE | 1. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Edirne
+İl seçiminden sonra: EDİRNE
+İhale türü seçiliyor: 1. İhale
+İhale türünden sonra il: EDİRNE
+Seçili ihale türü: 1. İhale
+Ara öncesi filtreler: İl=EDİRNE | Tür=1. İhale
+Ham ilan bağlantısı: 0
+Edirne | 1. İhale | Sayfa 1 | Yeni ilan: 0
+Filtre toplamı: 0
+========================================================================
+EDİRNE | 2. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Edirne
+İl seçiminden sonra: EDİRNE
+İhale türü seçiliyor: 2. İhale
+İhale türünden sonra il: EDİRNE
+Seçili ihale türü: 2. İhale
+Ara öncesi filtreler: İl=EDİRNE | Tür=2. İhale
+Ham ilan bağlantısı: 0
+Edirne | 2. İhale | Sayfa 1 | Yeni ilan: 0
+Filtre toplamı: 0
+8 saniye bekleniyor...
+========================================================================
+KIRKLARELİ | 1. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Kırklareli
+İl seçiminden sonra: KIRKLARELİ
+İhale türü seçiliyor: 1. İhale
+İhale türünden sonra il: KIRKLARELİ
+Seçili ihale türü: 1. İhale
+Ara öncesi filtreler: İl=KIRKLARELİ | Tür=1. İhale
+Ham ilan bağlantısı: 0
+Kırklareli | 1. İhale | Sayfa 1 | Yeni ilan: 0
+Filtre toplamı: 0
+========================================================================
+KIRKLARELİ | 2. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Kırklareli
+İl seçiminden sonra: KIRKLARELİ
+İhale türü seçiliyor: 2. İhale
+İhale türünden sonra il: KIRKLARELİ
+Seçili ihale türü: 2. İhale
+Ara öncesi filtreler: İl=KIRKLARELİ | Tür=2. İhale
+Ham ilan bağlantısı: 2
+Kırklareli | 2. İhale | Sayfa 1 | Yeni ilan: 2
+Filtre toplamı: 2
+8 saniye bekleniyor...
+========================================================================
+TEKİRDAĞ | 1. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Tekirdağ
+İl seçiminden sonra: TEKİRDAĞ
+İhale türü seçiliyor: 1. İhale
+İhale türünden sonra il: TEKİRDAĞ
+Seçili ihale türü: 1. İhale
+Ara öncesi filtreler: İl=TEKİRDAĞ | Tür=1. İhale
+Ham ilan bağlantısı: 6
+Tekirdağ | 1. İhale | Sayfa 1 | Yeni ilan: 4
+Filtre toplamı: 4
+========================================================================
+TEKİRDAĞ | 2. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Tekirdağ
+İl seçiminden sonra: TEKİRDAĞ
+İhale türü seçiliyor: 2. İhale
+İhale türünden sonra il: TEKİRDAĞ
+Seçili ihale türü: 2. İhale
+Ara öncesi filtreler: İl=TEKİRDAĞ | Tür=2. İhale
+Ham ilan bağlantısı: 2
+Tekirdağ | 2. İhale | Sayfa 1 | Yeni ilan: 2
+Filtre toplamı: 2
+8 saniye bekleniyor...
+========================================================================
+ÇANAKKALE | 1. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Çanakkale
+İl seçiminden sonra: ÇANAKKALE
+İhale türü seçiliyor: 1. İhale
+İhale türünden sonra il: ÇANAKKALE
+Seçili ihale türü: 1. İhale
+Ara öncesi filtreler: İl=ÇANAKKALE | Tür=1. İhale
+Ham ilan bağlantısı: 4
+Çanakkale | 1. İhale | Sayfa 1 | Yeni ilan: 4
+Filtre toplamı: 4
+========================================================================
+ÇANAKKALE | 2. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Çanakkale
+İl seçiminden sonra: ÇANAKKALE
+İhale türü seçiliyor: 2. İhale
+İhale türünden sonra il: ÇANAKKALE
+Seçili ihale türü: 2. İhale
+Ara öncesi filtreler: İl=ÇANAKKALE | Tür=2. İhale
+Ham ilan bağlantısı: 4
+Çanakkale | 2. İhale | Sayfa 1 | Yeni ilan: 4
+Filtre toplamı: 4
+8 saniye bekleniyor...
+========================================================================
+BALIKESİR | 1. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Balıkesir
+İl seçiminden sonra: BALIKESİR
+İhale türü seçiliyor: 1. İhale
+İhale türünden sonra il: BALIKESİR
+Seçili ihale türü: 1. İhale
+Ara öncesi filtreler: İl=BALIKESİR | Tür=1. İhale
+Ham ilan bağlantısı: 7
+Balıkesir | 1. İhale | Sayfa 1 | Yeni ilan: 7
+Filtre toplamı: 7
+========================================================================
+BALIKESİR | 2. İHALE
+========================================================================
+Başlangıç filtreleri: İl Seçiniz | İlçe Seçiniz | Fiyat Aralığı | Tür Seçiniz
+İl seçiliyor: Balıkesir
+İl seçiminden sonra: BALIKESİR
+İhale türü seçiliyor: 2. İhale
+İhale türünden sonra il: BALIKESİR
+Seçili ihale türü: 2. İhale
+Ara öncesi filtreler: İl=BALIKESİR | Tür=2. İhale
+Ham ilan bağlantısı: 4
+Balıkesir | 2. İhale | Sayfa 1 | Yeni ilan: 4
+Filtre toplamı: 4
+========================================================================
+GİB GÜNCELLEME SONUCU
+========================================================================
+Ham sonuç: 27
+Benzersiz ilan: 27
+Liste hatası: 0
+Limit algılandı: False
+Eklenen: 0
+Güncellenen: 0
+Değişmeyen: 27
+Aktarım hatası: 0
+Süre: 247.1 saniye
+Rapor: /home/runner/work/trakya-ihale-takip/trakya-ihale-takip/test_outputs/gib_son_guncelleme.json
+
+GİB sonucu: Başarılı
+GİB süresi: 247.5 saniye
+GİB eklenen: 0
+GİB güncellenen: 0
+GİB değişmeyen: 27
+
+========================================================================
+TÜM KAYNAKLAR SONUCU
+========================================================================
+SGK: Başarılı
+ilan.gov.tr: Başarılı
+GİB: Başarılı
+Toplam eklenen: 35
+Toplam güncellenen: 16
+Toplam değişmeyen: 208
+Toplam pasif yapılan: 0
+Toplam hata: 0
+Toplam süre: 3291.4 saniye
+Birleşik rapor: /home/runner/work/trakya-ihale-takip/trakya-ihale-takip/test_outputs/tum_kaynaklar_son_guncelleme.json
+Log dosyası: /home/runner/work/trakya-ihale-takip/trakya-ihale-takip/test_outputs/tum_kaynaklar_update.log
+
+Üç kaynak başarıyla güncellendi.
