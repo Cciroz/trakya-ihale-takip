@@ -1,0 +1,205 @@
+{
+  "basarili": true,
+  "baslangic_zamani": "2026-12-26T03:45:51.260325",
+  "bitis_zamani": "2026-12-26T04:40:57.646428",
+  "sure_saniye": 3306.386103,
+  "calisma_sirasi": [
+    "SGK",
+    "ilan.gov.tr",
+    "GİB"
+  ],
+  "kaynak_sonuclari": [
+    {
+      "kaynak": "SGK",
+      "basarili": true,
+      "baslangic_zamani": "2026-12-26T03:45:51.260559",
+      "bitis_zamani": "2026-12-26T03:47:56.064219",
+      "sure_saniye": 124.80366,
+      "cikis_kodu": 0,
+      "hata": null,
+      "rapor": {
+        "baslangic_zamani": "2026-12-26T03:45:51.690773",
+        "bitis_zamani": "2026-12-26T03:47:55.973149",
+        "sure_saniye": 124.282376,
+        "toplam_okunan": 332,
+        "hedef_ilani": 15,
+        "detay_okunan": 15,
+        "detay_hata_sayisi": 0,
+        "detay_hatalari": [],
+        "sehir_ozeti": {
+          "Edirne": 4,
+          "Kırklareli": 0,
+          "Tekirdağ": 9,
+          "Çanakkale": 0,
+          "Balıkesir": 2
+        },
+        "veritabani": {
+          "basarili": true,
+          "eklenen": 0,
+          "guncellenen": 15,
+          "degismeyen": 0,
+          "pasif_yapilan": 0,
+          "hatalar": []
+        }
+      },
+      "sayilar": {
+        "eklenen": 0,
+        "guncellenen": 15,
+        "degismeyen": 0,
+        "pasif_yapilan": 0,
+        "hata_sayisi": 0
+      }
+    },
+    {
+      "kaynak": "ilan.gov.tr",
+      "basarili": true,
+      "baslangic_zamani": "2026-12-26T03:47:56.064658",
+      "bitis_zamani": "2026-12-26T04:36:04.082394",
+      "sure_saniye": 2888.017736,
+      "cikis_kodu": 0,
+      "hata": null,
+      "rapor": {
+        "baslangic_zamani": "2026-12-26T03:47:56.470287",
+        "bitis_zamani": "2026-12-26T04:36:03.932404",
+        "sure_saniye": 2887.462117,
+        "kategori_sayisi": 7,
+        "sehir_sayisi": 5,
+        "filtre_sorgusu_sayisi": 35,
+        "liste_ilan_sayisi": 217,
+        "detayli_ilan_sayisi": 217,
+        "liste_hatalari": [],
+        "detay_hatalari": [],
+        "veritabani": {
+          "basarili": true,
+          "eklenen": 27,
+          "guncellenen": 4,
+          "degismeyen": 186,
+          "hatalar": []
+        }
+      },
+      "sayilar": {
+        "eklenen": 27,
+        "guncellenen": 4,
+        "degismeyen": 186,
+        "pasif_yapilan": 0,
+        "hata_sayisi": 0
+      }
+    },
+    {
+      "kaynak": "GİB",
+      "basarili": true,
+      "baslangic_zamani": "2026-12-26T04:36:04.082764",
+      "bitis_zamani": "2026-12-26T04:40:57.646075",
+      "sure_saniye": 293.563311,
+      "cikis_kodu": 0,
+      "hata": null,
+      "rapor": {
+        "baslangic_zamani": "2026-12-26T04:36:04.476506",
+        "bitis_zamani": "2026-12-26T04:40:57.563207",
+        "sure_saniye": 293.086701,
+        "hedef_sehirler": [
+          "Edirne",
+          "Kırklareli",
+          "Tekirdağ",
+          "Çanakkale",
+          "Balıkesir"
+        ],
+        "ham_sonuc_sayisi": 15,
+        "benzersiz_ilan_sayisi": 15,
+        "liste_hatalari": [],
+        "limit_algilandi": false,
+        "veritabani": {
+          "basarili": true,
+          "eklenen": 0,
+          "guncellenen": 0,
+          "degismeyen": 15,
+          "hatalar": []
+        }
+      },
+      "sayilar": {
+        "eklenen": 0,
+        "guncellenen": 0,
+        "degismeyen": 15,
+        "pasif_yapilan": 0,
+        "hata_sayisi": 0
+      }
+    }
+  ],
+  "sgk": {
+    "baslangic_zamani": "2026-12-26T03:45:51.690773",
+    "bitis_zamani": "2026-12-26T03:47:55.973149",
+    "sure_saniye": 124.282376,
+    "toplam_okunan": 332,
+    "hedef_ilani": 15,
+    "detay_okunan": 15,
+    "detay_hata_sayisi": 0,
+    "detay_hatalari": [],
+    "sehir_ozeti": {
+      "Edirne": 4,
+      "Kırklareli": 0,
+      "Tekirdağ": 9,
+      "Çanakkale": 0,
+      "Balıkesir": 2
+    },
+    "veritabani": {
+      "basarili": true,
+      "eklenen": 0,
+      "guncellenen": 15,
+      "degismeyen": 0,
+      "pasif_yapilan": 0,
+      "hatalar": []
+    }
+  },
+  "ilan_gov": {
+    "baslangic_zamani": "2026-12-26T03:47:56.470287",
+    "bitis_zamani": "2026-12-26T04:36:03.932404",
+    "sure_saniye": 2887.462117,
+    "kategori_sayisi": 7,
+    "sehir_sayisi": 5,
+    "filtre_sorgusu_sayisi": 35,
+    "liste_ilan_sayisi": 217,
+    "detayli_ilan_sayisi": 217,
+    "liste_hatalari": [],
+    "detay_hatalari": [],
+    "veritabani": {
+      "basarili": true,
+      "eklenen": 27,
+      "guncellenen": 4,
+      "degismeyen": 186,
+      "hatalar": []
+    }
+  },
+  "gib": {
+    "baslangic_zamani": "2026-12-26T04:36:04.476506",
+    "bitis_zamani": "2026-12-26T04:40:57.563207",
+    "sure_saniye": 293.086701,
+    "hedef_sehirler": [
+      "Edirne",
+      "Kırklareli",
+      "Tekirdağ",
+      "Çanakkale",
+      "Balıkesir"
+    ],
+    "ham_sonuc_sayisi": 15,
+    "benzersiz_ilan_sayisi": 15,
+    "liste_hatalari": [],
+    "limit_algilandi": false,
+    "veritabani": {
+      "basarili": true,
+      "eklenen": 0,
+      "guncellenen": 0,
+      "degismeyen": 15,
+      "hatalar": []
+    }
+  },
+  "veritabani": {
+    "basarili": true,
+    "eklenen": 27,
+    "guncellenen": 19,
+    "degismeyen": 201,
+    "pasif_yapilan": 0,
+    "hata_sayisi": 0,
+    "hatalar": []
+  },
+  "hatalar": []
+}
